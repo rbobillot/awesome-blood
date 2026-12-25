@@ -540,6 +540,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Embedded single-file database with versions, branches, diffs and merges."
                 },
+                Project {
+                    name: "iceblood",
+                    url: "https://github.com/nicosuave/iceblood",
+                    kind: .Program,
+                    about: "An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood."
+                },
             ]
         },
         Topic {
