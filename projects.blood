@@ -415,6 +415,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Prints directory trees, a rewrite of GNU tree in pure Blood."
                 },
                 Project {
+                    name: "ccsync"
+                    url: "https://github.com/aoprisan/ccsync"
+                    kind: .Program
+                    about: "Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography."
+                    path: .Some("blood")
+                },
+                Project {
                     name: "envbro"
                     url: "https://github.com/nicolasLuduena/envbro"
                     kind: .Program
