@@ -763,6 +763,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔧"
             projects: [
                 Project {
+                    name: "bloodywasm"
+                    url: "https://github.com/ilyasakin/bloodywasm"
+                    kind: .Package
+                    about: "Pure-Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI and zero-import Wasm-in-Wasm."
+                },
+                Project {
                     name: "blood-hadolint"
                     url: "https://github.com/yuseferi/blood-hadolint"
                     kind: .Program
