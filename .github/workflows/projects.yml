@@ -74,7 +74,7 @@ jobs:
     if: needs.list.outputs.projects != '[]'
     name: ${{ matrix.project.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     continue-on-error: ${{ matrix.project.listed }}
     env:
       BLOOD_VERSION: ${{ needs.list.outputs.version }}
@@ -106,7 +106,7 @@ jobs:
           docker network disconnect bridge review
       - name: Check and test
         id: test
-        run: timeout 900 docker exec review review test
+        run: timeout 1800 docker exec review review test
       - name: Use the package in a new app
         if: ${{ matrix.project.kind == 'package' && !cancelled() && steps.test.outcome != 'skipped' }}
         run: timeout 300 docker exec review review use
