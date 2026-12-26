@@ -264,6 +264,7 @@ The status shows the latest result:
 | **[blood-transfusion](https://github.com/robzilla1738/blood-transfusion)** | [@robzilla1738](https://github.com/robzilla1738) | 💻 Sends encrypted files to another computer with a short code, compatible with magic-wormhole. | ✅ |
 | **[bloodChef](https://github.com/slfg/bloodChef)** | [@slfg](https://github.com/slfg) | 💻 Decodes, converts and analyzes data for reverse engineering and forensics, inspired by CyberChef. | ✅ |
 | **[bloodground](https://github.com/praveenperera/bloodground)** | [@praveenperera](https://github.com/praveenperera) | 💻 Five small programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer. | ✅ |
+| **[bloodkit](https://github.com/ilyasakin/bloodkit)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly. | ➖ |
 | **[BloodLog](https://github.com/0xkernveil/BloodLog)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Detects and correlates events in local logs of many formats, with Sigma rules. | ✅ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
 | **[bsort](https://github.com/smrdotgg/bsort)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sort with the same options and output. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/83) |
@@ -354,6 +355,7 @@ The status shows the latest result:
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
 | **[fleam](https://github.com/regueiroangel/fleam)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Makes SVG files smaller, as a port of the default preset of SVGO. | ✅ |
 | **[hemadoc](https://github.com/rbobillot/hemadoc)** | [@rbobillot](https://github.com/rbobillot) | 💻 Makes documentation sites from READMEs and code, with snippets linked to their source. | ✅ |
+| **[komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs. | ➖ |
 | **[Onik97/blood-transfusion](https://github.com/Onik97/blood-transfusion)** | [@Onik97](https://github.com/Onik97) | 💻 Experiment that builds Blood programs for Windows and macOS from Linux, with Zig as the linker. | ✅ |
 | **[snippets](https://github.com/lamg/snippets)** | [@lamg](https://github.com/lamg) | 💻 Language server that completes code snippets, made for Helix. | ✅ |
 | **[stark-blood](https://github.com/starkwm/stark-blood)** | [@starkwm](https://github.com/starkwm) | 📦 Libraries for macOS system services, such as global hotkeys and application changes. | ➖ |
@@ -368,6 +370,7 @@ The status shows the latest result:
 | **[blood-patch-six](https://github.com/zhabinskiy/blood-patch-six)** | [@zhabinskiy](https://github.com/zhabinskiy) | 💻 Small 3D browser game where you plug cables to build up music. | ✅ |
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
+| **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ➖ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |
@@ -384,7 +387,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
-| **[bgpu](https://github.com/Joseluk/bgpu)** | [@Joseluk](https://github.com/Joseluk) | 📦 Port of the wgpu graphics API, drawing with Vulkan, Direct3D 12, Metal and OpenGL. | ➖ |
+| **[bgpu](https://github.com/Joseluk/bgpu)** | [@Joseluk](https://github.com/Joseluk) | 📦 Port of the wgpu graphics API, with a `webgpu.h` interface for other languages, drawing with Vulkan, Direct3D 12, Metal and OpenGL. | ➖ |
 | **[blood-kernels](https://github.com/atbender/blood-kernels)** | [@atbender](https://github.com/atbender) | 📦 Writes NVIDIA GPU kernels in Blood, inspects their PTX and launches them with the CUDA driver API. | ✅ |
 | **[blood-metal](https://github.com/0xZKnw/blood-metal)** | [@0xZKnw](https://github.com/0xZKnw) | 📦 Apple Metal compute bindings for Apple Silicon, with profiling. | ➖ |
 | **[blood-webgl](https://github.com/yusakman/blood-webgl)** | [@yusakman](https://github.com/yusakman) | 📦 WebGL2 bindings for a Blood 3D scene, with a checked constant table and an in-VM record host that tests call sequences without a browser. | ✅ |

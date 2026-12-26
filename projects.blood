@@ -390,6 +390,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Terminal pager for plain text and BGZF-compressed files."
                 },
                 Project {
+                    name: "bloodkit"
+                    url: "https://github.com/ilyasakin/bloodkit"
+                    kind: .Program
+                    about: "Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly."
+                },
+                Project {
                     name: "bloodground"
                     url: "https://github.com/praveenperera/bloodground"
                     kind: .Program
@@ -767,6 +773,14 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/ilyasakin/bloodywasm"
                     kind: .Package
                     about: "Pure-Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI and zero-import Wasm-in-Wasm."
+                    path: .Some("core")
+                },
+                Project {
+                    name: "komplexkonjugat/blood-oath"
+                    url: "https://github.com/komplexkonjugat/blood-oath"
+                    kind: .Program
+                    about: "Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs."
+                    skip: .Some("Builds against Blood 0.0.23 sources via integration/build.blood (49-line patch).")
                 },
                 Project {
                     name: "blood-hadolint"
@@ -938,6 +952,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🎮"
             projects: [
                 Project {
+                    name: "blooddoom"
+                    url: "https://github.com/ilyasakin/blooddoom"
+                    kind: .Program
+                    about: "DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly."
+                },
+                Project {
                     name: "bloodsweeper"
                     url: "https://github.com/luiscleto/bloodsweeper"
                     kind: .Program
@@ -1054,7 +1074,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "bgpu"
                     url: "https://github.com/Joseluk/bgpu"
                     kind: .Package
-                    about: "Port of the wgpu graphics API, drawing with Vulkan, Direct3D 12, Metal and OpenGL."
+                    about: "Port of the wgpu graphics API, with a `webgpu.h` interface for other languages, drawing with Vulkan, Direct3D 12, Metal and OpenGL."
                     skip: .Some("Needs std.Unsafe, which Blood does not give to fetched packages.")
                 },
                 Project {
