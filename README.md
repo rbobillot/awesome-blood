@@ -347,6 +347,7 @@ The status shows the latest result:
 | **[blood-watchexec](https://github.com/yuseferi/blood-watchexec)** | [@yuseferi](https://github.com/yuseferi) | 💻 Runs a command again whenever files change, and restarts servers. | ✅ |
 | **[bloodbank](https://github.com/consolelabs/bloodbank)** | [@consolelabs](https://github.com/consolelabs) | 💻 Finds Blood libraries on GitHub, and checks that they install and compile. | ✅ |
 | **[bloodver](https://github.com/wezter96/bloodver)** | [@wezter96](https://github.com/wezter96) | 💻 Alpha npm-style semantic versions and ranges for Node.js, with a WebAssembly core. | ✅ |
+| **[bloodywasm](https://github.com/ilyasakin/bloodywasm)** | [@ilyasakin](https://github.com/ilyasakin) | 📦 Pure-Blood WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C ABI and zero-import Wasm-in-Wasm. | ➖ |
 | **[blu](https://github.com/cortesi/blu)** | [@cortesi](https://github.com/cortesi) | 📦 An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine. | ➖ |
 | **[blud](https://github.com/2na3k/blud)** | [@2na3k](https://github.com/2na3k) | 💻 Language server for Blood, with clients for VS Code, Zed and Neovim. | ✅ |
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
