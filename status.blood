@@ -171,6 +171,7 @@ pub fn statuses() -> Vec<Status> {
         Status { name: "muninn-vault-lint", url: "https://github.com/raythurman2386/muninn-vault-lint", state: .Passing },
         Status { name: "wikilink", url: "https://github.com/raythurman2386/blood-wikilink", state: .Failing, failures: 1, issue: .Some("https://github.com/rbobillot/awesome-blood/issues/120") },
         Status { name: "blood-frontmatter", url: "https://github.com/raythurman2386/blood-frontmatter", state: .Passing },
+        Status { name: "columns", url: "https://github.com/Dava96/columns", state: .Passing },
         Status { name: "humanize", url: "https://github.com/infinitytmbots/humanize.blood", state: .Passing },
         Status { name: "libphonenumber.blood", url: "https://github.com/distortriver/libphonenumber.blood", state: .Passing },
         Status { name: "uap-blood", url: "https://github.com/Siemko/uap-blood", state: .Passing },
