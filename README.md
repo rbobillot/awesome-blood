@@ -257,7 +257,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[apexkb-blood](https://github.com/estridell/apexkb-blood)** | [@estridell](https://github.com/estridell) | 💻 Controls SteelSeries Apex keyboards on Linux, from key colors to the OLED screen. | ✅ |
 | **[baoc](https://github.com/WillCraig/baoc)** | [@WillCraig](https://github.com/WillCraig) | 💻 Early client for Advent of Code, a reimplementation of aoc-cli. | ✅ |
-| **[bcloc](https://github.com/caspiano/blood-cloc)** | [@caspiano](https://github.com/caspiano) | 💻 Counts code, comments and blank lines by language. | ➖ |
+| **[bcloc](https://github.com/caspiano/blood-cloc)** | [@caspiano](https://github.com/caspiano) | 💻 Counts code, comments and blank lines by language. | ✅ |
 | **[bleedhix](https://github.com/kulmicas/bleedhix)** | [@kulmicas](https://github.com/kulmicas) | 💻 Modal text editor for the terminal, with Helix-style keys. | ✅ |
 | **[bless](https://github.com/hyein-cbio/bless)** | [@hyein-cbio](https://github.com/hyein-cbio) | 💻 Terminal pager for plain text and BGZF-compressed files. | ✅ |
 | **[blood-adb-client](https://github.com/milesegan/blood-adb-client)** | [@milesegan](https://github.com/milesegan) | 💻 Android Debug Bridge client and library, ported from adb_client. | ✅ |
