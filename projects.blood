@@ -1154,6 +1154,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🧰"
             projects: [
                 Project {
+                    name: "columns"
+                    url: "https://github.com/Dava96/columns"
+                    kind: .Package
+                    about: "Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field."
+                },
+                Project {
                     name: "humanize"
                     url: "https://github.com/infinitytmbots/humanize.blood"
                     kind: .Package
