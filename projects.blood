@@ -932,6 +932,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🎮"
             projects: [
                 Project {
+                    name: "blooddoom"
+                    url: "https://github.com/ilyasakin/blooddoom"
+                    kind: .Program
+                    about: "DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly."
+                },
+                Project {
                     name: "bloodsweeper"
                     url: "https://github.com/luiscleto/bloodsweeper"
                     kind: .Program
