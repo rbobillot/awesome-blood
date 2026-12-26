@@ -763,6 +763,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔧"
             projects: [
                 Project {
+                    name: "komplexkonjugat/blood-oath"
+                    url: "https://github.com/komplexkonjugat/blood-oath"
+                    kind: .Program
+                    about: "Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs."
+                    skip: .Some("Builds against Blood 0.0.23 sources via integration/build.blood (49-line patch).")
+                },
+                Project {
                     name: "blood-hadolint"
                     url: "https://github.com/yuseferi/blood-hadolint"
                     kind: .Program

@@ -353,6 +353,7 @@ The status shows the latest result:
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
 | **[fleam](https://github.com/regueiroangel/fleam)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Makes SVG files smaller, as a port of the default preset of SVGO. | ✅ |
 | **[hemadoc](https://github.com/rbobillot/hemadoc)** | [@rbobillot](https://github.com/rbobillot) | 💻 Makes documentation sites from READMEs and code, with snippets linked to their source. | ✅ |
+| **[komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs. | ➖ |
 | **[Onik97/blood-transfusion](https://github.com/Onik97/blood-transfusion)** | [@Onik97](https://github.com/Onik97) | 💻 Experiment that builds Blood programs for Windows and macOS from Linux, with Zig as the linker. | ✅ |
 | **[snippets](https://github.com/lamg/snippets)** | [@lamg](https://github.com/lamg) | 💻 Language server that completes code snippets, made for Helix. | ✅ |
 | **[stark-blood](https://github.com/starkwm/stark-blood)** | [@starkwm](https://github.com/starkwm) | 📦 Libraries for macOS system services, such as global hotkeys and application changes. | ➖ |
