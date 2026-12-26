@@ -424,7 +424,7 @@ The status shows the latest result:
 | **[blood-brotli](https://github.com/arch-fan/blood-brotli)** | [@arch-fan](https://github.com/arch-fan) | 📦 Brotli encoder with levels 0 to 11, streams and dictionaries, also usable as a C library. | ✅ |
 | **[blood-nfd](https://github.com/tedin7/blood-nfd)** | [@tedin7](https://github.com/tedin7) | 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents. | ✅ |
 | **[blutwurst](https://github.com/fnumatic/blutwurst)** | [@fnumatic](https://github.com/fnumatic) | 📦 Parses and writes KDL v2 documents. | ✅ |
-| **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | ➖ |
+| **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | ✅ |
 | **[humanize](https://github.com/infinitytmbots/humanize.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Formats and parses human-readable numbers, sizes and durations, and displays relative times. | ✅ |
 | **[libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Port of Google's libphonenumber that parses, validates and formats phone numbers of every country. | ✅ |
 | **[openhours-blood](https://github.com/chneau/openhours-blood)** | [@chneau](https://github.com/chneau) | 📦 Parses and queries a subset of the OpenStreetMap opening hours format. | ✅ |
