@@ -231,7 +231,7 @@ The status shows the latest result:
 | **[inboxjot-blood](https://github.com/inboxjot/inboxjot-blood)** | [@inboxjot](https://github.com/inboxjot) | 📦 Experimental official SDK for the Inboxjot email API. | ✅ |
 | **[JakubSokolowski/sanguine](https://github.com/JakubSokolowski/sanguine)** | [@JakubSokolowski](https://github.com/JakubSokolowski) | 💻 Distributed S3-compatible object store built on Raft, with deterministic simulation tests. | ✅ |
 | **[postshiba-blood](https://github.com/postshiba/postshiba-blood)** | [@postshiba](https://github.com/postshiba) | 📦 Experimental client for the PostShiba email API, with stubs to test sends offline. | ➖ |
-| **[sanguicord](https://github.com/orkuhh/sanguicord)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ➖ |
+| **[sanguicord](https://github.com/orkuhh/sanguicord)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ✅ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | ✅ |
 
@@ -375,7 +375,7 @@ The status shows the latest result:
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
 | **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ✅ |
-| **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ➖ |
+| **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ✅ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |
