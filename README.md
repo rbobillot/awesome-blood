@@ -383,6 +383,7 @@ The status shows the latest result:
 | **[stark-blood](https://github.com/starkwm/stark-blood)** | [@starkwm](https://github.com/starkwm) | 📦 Libraries for macOS system services, such as global hotkeys and application changes. | ➖ |
 | **[violet-blood](https://github.com/third774/violet-blood)** | [@third774](https://github.com/third774) | 📦 Experimental SDK for writing small native VioletOS apps. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/26) |
 
+| **[BloodSugar](https://github.com/z99wE/BloodSugar)** | [@z99wE](https://github.com/z99wE) | Release tooling: one git tag cross-builds macOS/Linux/Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers. | ✅ |
 ### 🎮 Games
 
 | Project | Author | What it does | Status |
