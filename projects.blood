@@ -1617,6 +1617,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Platform for back-office web apps that compile to one program, with SQLite and PDF included."
                 },
+                Project {
+                    name: "GPUVista"
+                    url: "https://github.com/madewithblood/gpuvista-oss"
+                    kind: .Program
+                    about: "Self-hosted GPU cloud price and availability tracker with a web dashboard, read-only API and PostgreSQL history."
+                },
             ]
         },
         Topic {
