@@ -314,7 +314,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
-| **[blood-mssql](https://github.com/culpritsql/blood-mssql)** | [@culpritsql](https://github.com/culpritsql) | 📦 SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library. | ➖ |
+| **[blood-mssql](https://github.com/culpritsql/blood-mssql)** | [@culpritsql](https://github.com/culpritsql) | 📦 SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library. | ✅ |
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Embedded single-file database with versions, branches, diffs and merges. | ✅ |
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
 | **[clot](https://github.com/elcoosp/clot)** | [@elcoosp](https://github.com/elcoosp) | 📦 Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations. | ✅ |
@@ -393,7 +393,7 @@ The status shows the latest result:
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
 | **[BReview](https://github.com/raheelriax/breview)** | [@raheelriax](https://github.com/raheelriax) | 💻 Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff. | ➖ |
 | **[buildpack-blood](https://github.com/jamesward/buildpack-blood)** | [@jamesward](https://github.com/jamesward) | 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. | ➖ |
-| **[cicatrix](https://github.com/elcoosp/cicatrix)** | [@elcoosp](https://github.com/elcoosp) | 📦 Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff. | ➖ |
+| **[cicatrix](https://github.com/elcoosp/cicatrix)** | [@elcoosp](https://github.com/elcoosp) | 📦 Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff. | ✅ |
 | **[coag](https://github.com/elcoosp/coag)** | [@elcoosp](https://github.com/elcoosp) | 📦 Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses. | ✅ |
 | **[curdle](https://github.com/RefuseOdd/curdle)** | [@RefuseOdd](https://github.com/RefuseOdd) | 💻 Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. | ✅ |
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
@@ -426,7 +426,7 @@ The status shows the latest result:
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |
 | **[corpuscle](https://github.com/DECRUX9812/corpuscle)** | [@DECRUX9812](https://github.com/DECRUX9812) | 💻 3D action game in a capillary, and the blood drop toy that it comes from. | ✅ |
-| **[gdblood](https://github.com/Den1zzDev/gdblood)** | [@Den1zzDev](https://github.com/Den1zzDev) | 📦 Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/266) |
+| **[gdblood](https://github.com/Den1zzDev/gdblood)** | [@Den1zzDev](https://github.com/Den1zzDev) | 📦 Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8. | ✅ |
 | **[hell-house](https://github.com/nearbycoder/hell-house)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 First-person horror game for the browser, with flashing lights and loud noises. | ✅ |
 | **[marrow](https://github.com/MarrowMC/marrow)** | [@MarrowMC](https://github.com/MarrowMC) | 💻 Minecraft mod loader that attaches to the unmodified game and runs sandboxed mods. | ➖ |
 | **[only-blood](https://github.com/nearbycoder/only-blood)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Climbing game in a generated body that fills with blood, for the browser. | ✅ |
