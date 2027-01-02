@@ -1348,6 +1348,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "3D boxing game where Santa fights elves, a reindeer and two kids, playable in the browser."
                 },
+                Project {
+                    name: "bloodengine"
+                    url: "https://github.com/4cecoder/bloodengine"
+                    kind: .Program
+                    about: "3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in."
+                },
             ]
         },
         Topic {
