@@ -1024,11 +1024,11 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("core")
                 },
                 Project {
-                    name: "komplexkonjugat/blood-oath"
-                    url: "https://github.com/komplexkonjugat/blood-oath"
+                    name: "Bloath"
+                    url: "https://github.com/komplexkonjugat/bloath"
                     kind: .Program
-                    about: "Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs."
-                    skip: .Some("Builds against Blood 0.0.23 sources via integration/build.blood (49-line patch).")
+                    about: "Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs."
+                    skip: .Some("Builds against Blood 0.0.30 sources via integration/build.blood (49-line patch).")
                 },
                 Project {
                     name: "blood-hadolint"
