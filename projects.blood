@@ -689,6 +689,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository."
                     path: .Some("cli")
                 },
+                Project {
+                    name: "clot"
+                    url: "https://github.com/elcoosp/clot"
+                    kind: .Package
+                    about: "Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations."
+                },
             ]
         },
         Topic {
