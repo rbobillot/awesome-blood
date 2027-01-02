@@ -1820,6 +1820,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays and feature flags."
                 },
+                Project {
+                    name: "bloodseo"
+                    url: "https://github.com/ogentoai/bloodseo"
+                    kind: .Program
+                    about: "Keyword research, rank tracking, backlinks and site audits in the browser or over MCP, with paid data from treg.to."
+                },
             ]
         },
         Topic {
