@@ -33,6 +33,7 @@ jobs:
     outputs:
       projects: ${{ steps.list.outputs.projects }}
       version: ${{ steps.version.outputs.version }}
+      image: ${{ steps.key.outputs.key }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -61,6 +62,9 @@ jobs:
             (cd "$RUNNER_TEMP/old" && BLOOD_TOOLCHAIN=local blood run -- list) > "$RUNNER_TEMP/old.tsv"
             grep -vxFf "$RUNNER_TEMP/old.tsv" "$RUNNER_TEMP/all.tsv" > "$RUNNER_TEMP/new.tsv" || true
           elif [ "$GITHUB_EVENT_NAME" = push ]; then
+            # A run that ended while this one waited may have recorded new statuses.
+            git fetch --quiet --depth 1 origin main
+            git checkout --quiet FETCH_HEAD -- status.blood
             blood run -- untested "$BLOOD_VERSION" > "$RUNNER_TEMP/new.tsv"
           fi
           jq -Rnc --rawfile old "$RUNNER_TEMP/old.tsv" '($old | split("\n") | map(split("\t") | [.[0], .[2]])) as $listed
@@ -68,6 +72,32 @@ jobs:
               | .listed = ([.name, .url] | IN($listed[]))]' \
             "$RUNNER_TEMP/new.tsv" | sed 's/^/projects=/' >> "$GITHUB_OUTPUT"
           awk -F '\t' '$5 != "" { print "- Not tested: " $1 ". " $5 }' "$RUNNER_TEMP/new.tsv" >> "$GITHUB_STEP_SUMMARY"
+      # Every review uses the same container. It is built again each week, to update its packages.
+      - name: Name the container
+        id: key
+        env:
+          FILES: ${{ hashFiles('.github/review/Dockerfile', '.github/review/review.sh') }}
+        run: echo "key=review-$BLOOD_VERSION-$(date -u +%G-%V)-$FILES" >> "$GITHUB_OUTPUT"
+      - name: Look for the container
+        id: image
+        if: steps.list.outputs.projects != '[]'
+        uses: actions/cache/restore@v6
+        with:
+          key: ${{ steps.key.outputs.key }}
+          path: ${{ runner.temp }}/review.tar
+          lookup-only: true
+      - name: Build the container
+        if: steps.list.outputs.projects != '[]' && steps.image.outputs.cache-hit != 'true'
+        run: |
+          docker build --quiet --tag review --build-arg BLOOD_VERSION .github/review
+          docker save --output "$RUNNER_TEMP/review.tar" review
+          ls -lh "$RUNNER_TEMP/review.tar"
+      - name: Save the container
+        if: steps.list.outputs.projects != '[]' && steps.image.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          key: ${{ steps.key.outputs.key }}
+          path: ${{ runner.temp }}/review.tar
 
   review:
     needs: list
@@ -76,6 +106,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     continue-on-error: ${{ matrix.project.listed }}
+    cache-mode: read # The code of a project must not change the container of the next runs.
     env:
       BLOOD_VERSION: ${{ needs.list.outputs.version }}
     strategy:
@@ -86,8 +117,19 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Build the container
-        run: docker build --quiet --tag review --build-arg BLOOD_VERSION .github/review
+      - name: Download the container
+        id: image
+        continue-on-error: true
+        uses: actions/cache/restore@v6
+        with:
+          key: ${{ needs.list.outputs.image }}
+          path: ${{ runner.temp }}/review.tar
+      - name: Prepare the container
+        env:
+          FOUND: ${{ steps.image.outputs.cache-hit }}
+        run: |
+          if [ "$FOUND" = true ] && docker load --quiet --input "$RUNNER_TEMP/review.tar"; then exit; fi
+          docker build --quiet --tag review --build-arg BLOOD_VERSION .github/review
       - name: Download the project
         env:
           KIND: ${{ matrix.project.kind }}

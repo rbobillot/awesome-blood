@@ -42,6 +42,11 @@ This issue closes by itself when the project passes again.
 END
 }
 
+# Prints the address of a repository, and whether it is archived.
+archived() {
+  echo "$1 $(gh api "repos/${1#https://github.com/}" --jq .archived < /dev/null || echo unknown)"
+}
+
 # The branch that removes a project.
 removal() {
   echo "remove/$(tr -c 'A-Za-z0-9\n' - <<< "$1")"
@@ -55,13 +60,13 @@ if [ -n "$last" ]; then
 fi
 
 blood run -- list | awk -F '\t' '{ print $1 "\t" $3 "\t" ($5 == "" ? "-" : "skip") }' > "$work/projects.tsv"
+export -f archived
+cut -f 2 "$work/projects.tsv" | grep '^https://github.com/' | sort -u |
+  xargs -P 8 -d '\n' -I {} bash -c 'archived "$1"' _ {} > "$work/archived.txt"
 while IFS=$'\t' read -r name url skip; do
   result=$(result "$name")
   if [ "$skip" = skip ]; then result=pass; fi # The README shows it as not tested.
-  if [[ "$url" == https://github.com/* ]] &&
-    [ "$(gh api "repos/${url#https://github.com/}" --jq .archived < /dev/null || echo unknown)" = true ]; then
-    result=archived
-  fi
+  if grep -qxF "$url true" "$work/archived.txt"; then result=archived; fi
 
   number=$(issue "$name" number)
   link=$(issue "$name" url)
