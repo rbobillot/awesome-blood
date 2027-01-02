@@ -1382,6 +1382,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "Packs struct fields into fewer bits using refinement types, fixed-length text and string patterns."
                 },
+                Project {
+                    name: "nldate"
+                    url: "https://github.com/JellyPork/blood-nldate"
+                    kind: .Package
+                    path: .Some("nldate")
+                    about: "Finds dates, times and ranges in English and Spanish text."
+                },
             ]
         },
         Topic {
