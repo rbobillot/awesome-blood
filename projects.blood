@@ -1707,6 +1707,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
                 },
+                Project {
+                    name: "blood-map"
+                    url: "https://github.com/chungjung-d/blood-map"
+                    kind: .Program
+                    about: "Draws maps from MapLibre styles on the CPU, as pictures or in a window, with labels, 3D buildings, terrain and a globe."
+                },
             ]
         },
         Topic {
