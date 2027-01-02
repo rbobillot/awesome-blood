@@ -1086,6 +1086,12 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("pkg/macos")
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "stagehand"
+                    url: "https://github.com/dass-blood/stagehand"
+                    kind: .Program
+                    about: "Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree."
+                },
             ]
         },
         Topic {
