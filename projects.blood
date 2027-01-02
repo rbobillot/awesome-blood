@@ -1814,6 +1814,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Static site generator for Markdown and HTML templates that compares the finished site before and after a change."
                 },
+                Project {
+                    name: "bloodstat"
+                    url: "https://github.com/ogentoai/bloodstat"
+                    kind: .Program
+                    about: "Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays and feature flags."
+                },
             ]
         },
         Topic {
