@@ -314,6 +314,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[blood-mssql](https://github.com/culpritsql/blood-mssql)** | [@culpritsql](https://github.com/culpritsql) | 📦 SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library. | ➖ |
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Embedded single-file database with versions, branches, diffs and merges. | ✅ |
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
 | **[clot](https://github.com/elcoosp/clot)** | [@elcoosp](https://github.com/elcoosp) | 📦 Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations. | ➖ |

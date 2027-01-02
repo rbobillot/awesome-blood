@@ -751,6 +751,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("pkg/clot")
                     about: "Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations."
                 },
+                Project {
+                    name: "blood-mssql"
+                    url: "https://github.com/culpritsql/blood-mssql"
+                    kind: .Package
+                    about: "SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library."
+                    path: .Some("mssql")
+                },
             ]
         },
         Topic {
