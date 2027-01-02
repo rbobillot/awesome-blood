@@ -1092,6 +1092,14 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree."
                 },
+                Project {
+                    name: "BReview"
+                    url: "https://github.com/raheelriax/breview"
+                    kind: .Program
+                    about: "Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff."
+                    path: .Some("app")
+                    skip: .Some("Needs macOS.")
+                },
             ]
         },
         Topic {
