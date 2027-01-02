@@ -9,7 +9,8 @@ repo="$GITHUB_REPOSITORY"
 run="$GITHUB_SERVER_URL/$repo/actions/runs/$GITHUB_RUN_ID"
 compare="$GITHUB_SERVER_URL/$repo/compare"
 
-gh api --paginate "repos/$repo/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" --jq '.jobs[]' | jq -s . > "$work/jobs.json"
+# The name of a job starts with the one of its group: `group 1 / NAME`.
+gh api --paginate "repos/$repo/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" --jq '.jobs[]' | jq -s 'map(.name |= sub("^.* / "; ""))' > "$work/jobs.json"
 gh label create project-status --repo "$repo" --force --description "Weekly checks of the community projects" --color FBCA04
 gh issue list --repo "$repo" --label project-status --state open --limit 500 --json number,title,url > "$work/issues.json"
 
@@ -42,6 +43,11 @@ This issue closes by itself when the project passes again.
 END
 }
 
+# Prints the address of a repository, and whether it is archived.
+archived() {
+  echo "$1 $(gh api "repos/${1#https://github.com/}" --jq .archived < /dev/null || echo unknown)"
+}
+
 # The branch that removes a project.
 removal() {
   echo "remove/$(tr -c 'A-Za-z0-9\n' - <<< "$1")"
@@ -55,13 +61,13 @@ if [ -n "$last" ]; then
 fi
 
 blood run -- list | awk -F '\t' '{ print $1 "\t" $3 "\t" ($5 == "" ? "-" : "skip") }' > "$work/projects.tsv"
+export -f archived
+cut -f 2 "$work/projects.tsv" | grep '^https://github.com/' | sort -u |
+  xargs -P 8 -d '\n' -I {} bash -c 'archived "$1"' _ {} > "$work/archived.txt"
 while IFS=$'\t' read -r name url skip; do
   result=$(result "$name")
   if [ "$skip" = skip ]; then result=pass; fi # The README shows it as not tested.
-  if [[ "$url" == https://github.com/* ]] &&
-    [ "$(gh api "repos/${url#https://github.com/}" --jq .archived < /dev/null || echo unknown)" = true ]; then
-    result=archived
-  fi
+  if grep -qxF "$url true" "$work/archived.txt"; then result=archived; fi
 
   number=$(issue "$name" number)
   link=$(issue "$name" url)
