@@ -658,6 +658,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Finds files by name recursively, a small fd clone that skips .git and filters by extension and type."
                 },
+                Project {
+                    name: "bloodcat"
+                    url: "https://github.com/jezzerstudio/bloodcat"
+                    kind: .Program
+                    about: "Prints files with line numbers and syntax highlighting, a small bat clone."
+                },
             ]
         },
         Topic {
