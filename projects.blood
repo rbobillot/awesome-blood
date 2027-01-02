@@ -1669,6 +1669,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Early vector tile builder that writes points from GeoJSON and CSV to MBTiles."
                 },
+                Project {
+                    name: "hematite"
+                    url: "https://github.com/desboisGIT/hematite"
+                    kind: .Package
+                    about: "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
+                },
             ]
         },
         Topic {
