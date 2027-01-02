@@ -664,6 +664,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Prints files with line numbers and syntax highlighting, a small bat clone."
                 },
+                Project {
+                    name: "bloodjq"
+                    url: "https://github.com/jezzerstudio/bloodjq"
+                    kind: .Program
+                    about: "Queries and pretty-prints JSON from the terminal, a small jq clone."
+                },
             ]
         },
         Topic {
