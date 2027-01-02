@@ -69,7 +69,9 @@ jobs:
           fi
           jq -Rnc --rawfile old "$RUNNER_TEMP/old.tsv" '($old | split("\n") | map(split("\t") | [.[0], .[2]])) as $listed
             | [inputs | split("\t") | {name: .[0], kind: .[1], url: .[2], path: .[3], skip: .[4]} | select(.skip == "") | del(.skip)
-              | .listed = ([.name, .url] | IN($listed[]))]' \
+              | .listed = ([.name, .url] | IN($listed[]))]
+            # GitHub accepts at most 256 jobs in a matrix, so the projects are in groups.
+            | [range(0; length; 200) as $i | .[$i:$i + 200]]' \
             "$RUNNER_TEMP/new.tsv" | sed 's/^/projects=/' >> "$GITHUB_OUTPUT"
           awk -F '\t' '$5 != "" { print "- Not tested: " $1 ". " $5 }' "$RUNNER_TEMP/new.tsv" >> "$GITHUB_STEP_SUMMARY"
       # Every review uses the same container. It is built again each week, to update its packages.
@@ -102,61 +104,17 @@ jobs:
   review:
     needs: list
     if: needs.list.outputs.projects != '[]'
-    name: ${{ matrix.project.name }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    continue-on-error: ${{ matrix.project.listed }}
-    cache-mode: read # The code of a project must not change the container of the next runs.
-    env:
-      BLOOD_VERSION: ${{ needs.list.outputs.version }}
     strategy:
       fail-fast: false
       matrix:
-        project: ${{ fromJSON(needs.list.outputs.projects) }}
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - name: Download the container
-        id: image
-        continue-on-error: true
-        uses: actions/cache/restore@v6
-        with:
-          key: ${{ needs.list.outputs.image }}
-          path: ${{ runner.temp }}/review.tar
-      - name: Prepare the container
-        env:
-          FOUND: ${{ steps.image.outputs.cache-hit }}
-        run: |
-          if [ "$FOUND" = true ] && docker load --quiet --input "$RUNNER_TEMP/review.tar"; then exit; fi
-          docker build --quiet --tag review --build-arg BLOOD_VERSION .github/review
-      - name: Download the project
-        env:
-          KIND: ${{ matrix.project.kind }}
-          URL: ${{ matrix.project.url }}
-          DIR: ${{ matrix.project.path }}
-        run: |
-          # Docker opens the ports below 1024 to everyone: the sysctl closes them, as on a usual Linux.
-          docker run --detach --name review --init --cap-drop ALL --security-opt no-new-privileges \
-            --sysctl net.ipv4.ip_unprivileged_port_start=1024 \
-            --memory 12g --pids-limit 4096 --env KIND --env URL --env DIR review sleep infinity
-          docker exec review review download
-      # record.sh counts a failure of this step and the next two against the project.
-      - name: Read the project
-        run: |
-          docker exec review review fetch
-          docker network disconnect bridge review
-      - name: Check and test
-        id: test
-        run: timeout 1800 docker exec review review test
-      - name: Use the package in a new app
-        if: ${{ matrix.project.kind == 'package' && !cancelled() && steps.test.outcome != 'skipped' }}
-        run: timeout 300 docker exec review review use
-      # Only a warning: many examples need a server, a GPU or arguments.
-      - name: Run the examples
-        continue-on-error: true
-        if: ${{ !cancelled() && steps.test.outcome != 'skipped' }}
-        run: timeout 600 docker exec review review examples
+        projects: ${{ fromJSON(needs.list.outputs.projects) }}
+    name: review
+    cache-mode: read # The code of a project must not change the container of the next runs.
+    uses: ./.github/workflows/review.yml
+    with:
+      projects: ${{ toJSON(matrix.projects) }}
+      version: ${{ needs.list.outputs.version }}
+      image: ${{ needs.list.outputs.image }}
 
   record:
     needs: [list, review]
