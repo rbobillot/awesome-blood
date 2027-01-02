@@ -1222,6 +1222,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Scans AWS Terraform with 375 checks ported from checkov, and cannot use the network."
                 },
+                Project {
+                    name: "wes/bloodbank"
+                    url: "https://github.com/wes/bloodbank"
+                    kind: .Program
+                    about: "Indexes every public package manifest on GitHub, and serves a site with capability badges and generated API docs."
+                    path: .Some("crawler")
+                },
             ]
         },
         Topic {
