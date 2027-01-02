@@ -1475,6 +1475,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🧰"
             projects: [
                 Project {
+                    name: "blood-uuid"
+                    url: "https://github.com/jezzerstudio/blood-uuid"
+                    kind: .Package
+                    about: "Generates, parses and formats version 4 and nil UUIDs."
+                },
+                Project {
                     name: "columns"
                     url: "https://github.com/Dava96/columns"
                     kind: .Package

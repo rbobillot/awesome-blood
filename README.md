@@ -488,6 +488,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[blood-brotli](https://github.com/arch-fan/blood-brotli)** | [@arch-fan](https://github.com/arch-fan) | 📦 Brotli encoder with levels 0 to 11, streams and dictionaries, also usable as a C library. | ✅ |
 | **[blood-nfd](https://github.com/tedin7/blood-nfd)** | [@tedin7](https://github.com/tedin7) | 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents. | ✅ |
+| **[blood-uuid](https://github.com/jezzerstudio/blood-uuid)** | [@jezzerstudio](https://github.com/jezzerstudio) | 📦 Generates, parses and formats version 4 and nil UUIDs. | ➖ |
 | **[blutwurst](https://github.com/fnumatic/blutwurst)** | [@fnumatic](https://github.com/fnumatic) | 📦 Parses and writes KDL v2 documents. | ✅ |
 | **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/188) |
 | **[fibrine](https://github.com/elcoosp/fibrine)** | [@elcoosp](https://github.com/elcoosp) | 📦 CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language. | ✅ |
