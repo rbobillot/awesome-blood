@@ -373,6 +373,7 @@ The status shows the latest result:
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[bleet](https://github.com/maria-rcks/bleet)** | [@maria-rcks](https://github.com/maria-rcks) | 💻 Early tool that runs a job on whichever of your machines has room. | ✅ |
+| **[Bloath](https://github.com/komplexkonjugat/bloath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs. | ➖ |
 | **[blood-actionlint](https://github.com/yuseferi/blood-actionlint)** | [@yuseferi](https://github.com/yuseferi) | 💻 Checks GitHub Actions workflow files, with actionlint's messages. | ✅ |
 | **[blood-flake](https://github.com/itsethandev/blood-flake)** | [@itsethandev](https://github.com/itsethandev) | 💻 Nix flake that packages the Blood compiler and standard library for x86-64 Linux. | ➖ |
 | **[blood-hadolint](https://github.com/yuseferi/blood-hadolint)** | [@yuseferi](https://github.com/yuseferi) | 💻 Finds common mistakes in Dockerfiles, using hadolint's rule codes. | ✅ |
@@ -399,7 +400,6 @@ The status shows the latest result:
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
 | **[fleam](https://github.com/regueiroangel/fleam)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Makes SVG files smaller, as a port of the default preset of SVGO. | ✅ |
 | **[hemadoc](https://github.com/rbobillot/hemadoc)** | [@rbobillot](https://github.com/rbobillot) | 💻 Makes documentation sites from READMEs and code, with snippets linked to their source. | ✅ |
-| **[Bloath](https://github.com/komplexkonjugat/bloath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs. | ➖ |
 | **[Onik97/blood-transfusion](https://github.com/Onik97/blood-transfusion)** | [@Onik97](https://github.com/Onik97) | 💻 Experiment that builds Blood programs for Windows and macOS from Linux, with Zig as the linker. | ✅ |
 | **[snippets](https://github.com/lamg/snippets)** | [@lamg](https://github.com/lamg) | 💻 Language server that completes code snippets, made for Helix. | ✅ |
 | **[stagehand](https://github.com/dass-blood/stagehand)** | [@dass-blood](https://github.com/dass-blood) | 💻 Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree. | ✅ |
