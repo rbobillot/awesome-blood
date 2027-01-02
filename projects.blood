@@ -640,6 +640,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Shows every Linux autostart entry in one table, from desktop apps and systemd to cron and Docker."
                 },
+                Project {
+                    name: "aorte"
+                    url: "https://github.com/elcoosp/aorte"
+                    kind: .Package
+                    about: "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
+                },
             ]
         },
         Topic {
