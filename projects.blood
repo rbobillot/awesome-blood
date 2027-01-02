@@ -174,6 +174,36 @@ pub fn topics() -> Vec<Topic> {
                     about: "Terminal chat and API server that runs Qwen models on NVIDIA GPUs or the CPU."
                     skip: .Some("Needs Vulkan.")
                 },
+                Project {
+                    name: "ksearch"
+                    url: "https://github.com/tedin7/ksearch"
+                    kind: .Program
+                    about: "Markdown full-text search engine and interactive knowledge-graph HTTP server."
+                },
+                Project {
+                    name: "mrouter"
+                    url: "https://github.com/tedin7/mrouter"
+                    kind: .Program
+                    about: "Multi-port LoRA-switching HTTP/1.1 LLM router for llama-server and non-blocking epoll TCP port forwarder."
+                },
+                Project {
+                    name: "phonema"
+                    url: "https://github.com/tedin7/phonema"
+                    kind: .Package
+                    about: "Pure-Blood Whisper GGML speech-to-text inference engine and Q4_0 model compressor with zero FFI and zero host I/O."
+                },
+                Project {
+                    name: "phonema-mic"
+                    url: "https://github.com/tedin7/phonema-mic"
+                    kind: .Package
+                    about: "Glue package connecting the mic audio driver and phonema for push-to-talk and energy-VAD offline speech input."
+                },
+                Project {
+                    name: "sillaba"
+                    url: "https://github.com/tedin7/sillaba"
+                    kind: .Package
+                    about: "Pure-Blood SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5, and BGE-M3 models."
+                },
             ]
         },
         Topic {
@@ -226,6 +256,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("discord")
                 },
                 Project {
+                    name: "Plasmaflow"
+                    url: "https://github.com/ctrlaltship/plasmaflow"
+                    kind: .Package
+                    about: "Durable workflow SDK that replays completed steps and waits for timers, signals or approvals."
+                    path: .Some("packages/sdk")
+                },
+                Project {
                     name: "postshiba-blood"
                     url: "https://github.com/postshiba/postshiba-blood"
                     kind: .Package
@@ -260,10 +297,10 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("pkg")
                 },
                 Project {
-                    name: "blood-mongo"
-                    url: "https://github.com/tedin7/blood-mongo"
+                    name: "monolito"
+                    url: "https://github.com/tedin7/monolito"
                     kind: .Package
-                    about: "MongoDB client and BSON library without C code, for private networks as it has no TLS."
+                    about: "MongoDB client and BSON 1.1 library without C code or TLS, for private networks; SCRAM uses Blood's unaudited cryptography."
                     path: .Some("mongo")
                 },
                 Project {
@@ -330,6 +367,30 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/yuriharrison/Tokiobleeds"
                     kind: .Package
                     about: "Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs."
+                },
+                Project {
+                    name: "bussola"
+                    url: "https://github.com/tedin7/bussola"
+                    kind: .Package
+                    about: "Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH query builder, and SPF/DMARC/DKIM diagnostics with a WebAssembly target."
+                },
+                Project {
+                    name: "corrente"
+                    url: "https://github.com/tedin7/corrente"
+                    kind: .Package
+                    about: "Pure-Blood Miniflux v1 REST API client built on Blood's http.Client service seam."
+                },
+                Project {
+                    name: "passaporto"
+                    url: "https://github.com/tedin7/passaporto"
+                    kind: .Package
+                    about: "Pure-Blood Google OAuth 2.0 Authorization Code with PKCE (S256) and signed cookie helpers, using unaudited cryptography."
+                },
+                Project {
+                    name: "squillo"
+                    url: "https://github.com/tedin7/squillo"
+                    kind: .Package
+                    about: "Pure-Blood Web Push library implementing RFC 8291 aes128gcm encryption and RFC 8292 VAPID ES256 authentication, with unaudited cryptography."
                 },
             ]
         },
@@ -417,6 +478,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Builds VST3 effects and instruments for music programs, and checks that their knobs come back after reopening."
                 },
+                Project {
+                    name: "soglia"
+                    url: "https://github.com/tedin7/soglia"
+                    kind: .Package
+                    about: "Pure-Blood zero-I/O speech activity gate, pre-roll PCM ring buffer, and fuzzy Italian/English wake-word matcher."
+                },
             ]
         },
         Topic {
@@ -428,6 +495,12 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program
                     about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
+                },
+                Project {
+                    name: "coldblood"
+                    url: "https://github.com/0motionguy/coldblood"
+                    kind: .Program
+                    about: "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly."
                 },
                 Project {
                     name: "pdfblood"
@@ -701,6 +774,24 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."
                 },
+                Project {
+                    name: "clotwall"
+                    url: "https://github.com/tedin7/clotwall"
+                    kind: .Program
+                    about: "Linux intrusion-prevention daemon with a linear-time DFA matcher and atomic kernel nftables sets."
+                },
+                Project {
+                    name: "polso"
+                    url: "https://github.com/tedin7/polso"
+                    kind: .Program
+                    about: "Interactive Linux process viewer in the spirit of htop, built on Blood's terminal package."
+                },
+                Project {
+                    name: "sonda"
+                    url: "https://github.com/tedin7/sonda"
+                    kind: .Program
+                    about: "Multi-protocol healthcheck prober CLI and daemon for HTTP, TCP, Redis, PostgreSQL, and MongoDB."
+                },
             ]
         },
         Topic {
@@ -757,6 +848,18 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library."
                     path: .Some("mssql")
+                },
+                Project {
+                    name: "pgcblock"
+                    url: "https://github.com/tedin7/pgcblock"
+                    kind: .Package
+                    about: "Pure-Blood columnar ZSTD micro-block codec (BCBLK2) for PostgreSQL STORAGE EXTERNAL slicing and 128-bit BLAKE3 multiset hashing."
+                },
+                Project {
+                    name: "tardigrade"
+                    url: "https://github.com/tedin7/tardigrade"
+                    kind: .Program
+                    about: "Read-only SSH slow-query and slow-page monitor for PostgreSQL, ClickHouse, MongoDB, and Redis."
                 },
             ]
         },
@@ -936,6 +1039,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "File manager with previews and tags, ported from rustyfiles."
                 },
                 Project {
+                    name: "pake-blood"
+                    url: "https://github.com/AkashPriyadarshii/pake-blood"
+                    kind: .Program
+                    about: "Turns a web page into a small Windows 11 desktop app that uses WebView2 and can be suspended in the tray."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
                     name: "pdfeditor-macos"
                     url: "https://github.com/danxvv/pdfeditor-macos"
                     kind: .Program
@@ -1024,11 +1134,11 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("core")
                 },
                 Project {
-                    name: "komplexkonjugat/blood-oath"
-                    url: "https://github.com/komplexkonjugat/blood-oath"
+                    name: "Bloath"
+                    url: "https://github.com/komplexkonjugat/bloath"
                     kind: .Program
-                    about: "Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs."
-                    skip: .Some("Builds against Blood 0.0.23 sources via integration/build.blood (49-line patch).")
+                    about: "Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs."
+                    skip: .Some("Builds against Blood 0.0.30 sources via integration/build.blood (49-line patch).")
                 },
                 Project {
                     name: "blood-hadolint"
@@ -1246,6 +1356,43 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("engine")
                     about: "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
                 },
+                Project {
+                    name: "capsula"
+                    url: "https://github.com/tedin7/capsula"
+                    kind: .Package
+                    about: "Linux mount-namespace enclosures, irreversible capability drop, privilege switching, and clean execve bindings."
+                },
+                Project {
+                    name: "carapace"
+                    url: "https://github.com/tedin7/carapace"
+                    kind: .Package
+                    about: "Pure-Blood static inspector for Android APK, Binary XML (AXML), and DEX headers with zero FFI."
+                },
+                Project {
+                    name: "midollo"
+                    url: "https://github.com/tedin7/midollo"
+                    kind: .Program
+                    about: "Freestanding AArch64 Blood subsystems for Linux vmlinux and a compile-time kernel verification SDK."
+                    skip: .Some("Freestanding AArch64 Linux kernel (vmlinux) subsystems; no root workspace manifest.")
+                },
+                Project {
+                    name: "parity"
+                    url: "https://github.com/tedin7/parity"
+                    kind: .Package
+                    about: "Pure-Blood component-by-component visual and design-token parity comparator with contact sheets and audit reports."
+                },
+                Project {
+                    name: "pharos"
+                    url: "https://github.com/tedin7/pharos"
+                    kind: .Program
+                    about: "Single-binary web performance, accessibility, and SEO auditor with a Lantern DAG simulator and WebAssembly core."
+                },
+                Project {
+                    name: "valet"
+                    url: "https://github.com/tedin7/valet"
+                    kind: .Package
+                    about: "Pure-Blood Google Colab GPU/TPU runtime allocator and assignment-reconciliation state machine."
+                },
             ]
         },
         Topic {
@@ -1439,6 +1586,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📝"
             projects: [
                 Project {
+                    name: "blood-docx"
+                    url: "https://github.com/aloki-alok/blood-docx"
+                    kind: .Program
+                    about: "Converts Word, Excel and PowerPoint files to Markdown and HTML, from the command line, Python, Node.js or the browser."
+                },
+                Project {
                     name: "blood-lychee"
                     url: "https://github.com/yuseferi/blood-lychee"
                     kind: .Program
@@ -1512,8 +1665,8 @@ pub fn topics() -> Vec<Topic> {
                     about: "Brotli encoder with levels 0 to 11, streams and dictionaries, also usable as a C library."
                 },
                 Project {
-                    name: "blood-nfd"
-                    url: "https://github.com/tedin7/blood-nfd"
+                    name: "accento"
+                    url: "https://github.com/tedin7/accento"
                     kind: .Package
                     about: "Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents."
                 },
@@ -1563,6 +1716,54 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("glotte")
                     about: "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
                 },
+                Project {
+                    name: "argine"
+                    url: "https://github.com/tedin7/argine"
+                    kind: .Package
+                    about: "Pure-Blood ALTCHA-compatible SHA-256 proof-of-work challenge generator, solver, and verifier with a WebAssembly target, using unaudited cryptography."
+                },
+                Project {
+                    name: "calco"
+                    url: "https://github.com/tedin7/calco"
+                    kind: .Package
+                    about: "Pure-Blood parser and converter toolkit for DXF, STL, OBJ, DBF, and RTF formats with a WebAssembly target."
+                },
+                Project {
+                    name: "ceralacca"
+                    url: "https://github.com/tedin7/ceralacca"
+                    kind: .Package
+                    about: "Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with a WebAssembly target."
+                },
+                Project {
+                    name: "libretto"
+                    url: "https://github.com/tedin7/libretto"
+                    kind: .Package
+                    about: "Pure-Blood EPUB 2.0 and 3.0 builder, inspector, and Markdown-to-EPUB converter."
+                },
+                Project {
+                    name: "netexpress"
+                    url: "https://github.com/tedin7/netexpress"
+                    kind: .Package
+                    about: "Streaming European NeTEx rail timetable reader and GTFS writer in pure Blood."
+                },
+                Project {
+                    name: "pellicola"
+                    url: "https://github.com/tedin7/pellicola"
+                    kind: .Package
+                    about: "Pure-Blood EXIF, IPTC, and XMP metadata reader and lossless stripper for JPEG, PNG, and WebP with a WebAssembly target."
+                },
+                Project {
+                    name: "striscia"
+                    url: "https://github.com/tedin7/striscia"
+                    kind: .Package
+                    about: "Pure-Blood 1D barcode encoder for EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 with SVG and bitmap output and a WebAssembly target."
+                },
+                Project {
+                    name: "torchio"
+                    url: "https://github.com/tedin7/torchio"
+                    kind: .Package
+                    about: "Pure-Blood PDF 1.7 vector writer, lossless MediaBox cropper, metadata stripper, and ToUnicode CMap decoder with a WebAssembly target."
+                },
             ]
         },
         Topic {
@@ -1599,6 +1800,12 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/jamesward/rss2mcp"
                     kind: .Program
                     about: "MCP server that sends agents an event for each new item of an RSS or Atom feed."
+                },
+                Project {
+                    name: "superblood"
+                    url: "https://github.com/yanstd888/superblood"
+                    kind: .Program
+                    about: "Pre-alpha coding agent harness in Blood with quota-aware routing, 429 fallback, Telegram control, scope-locked tools and secret redaction."
                 },
                 Project {
                     name: "bctx"
@@ -1672,6 +1879,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Early library to call AI models from several providers through one interface, with tools and typed answers."
                     path: .Some("ai")
                 },
+                Project {
+                    name: "sonora"
+                    url: "https://github.com/tedin7/sonora"
+                    kind: .Package
+                    about: "Pure-Blood zero-I/O protocol codec, hibernate/resume session state machine, and micro-USD budget meter for the Gemini Live API."
+                },
             ]
         },
         Topic {
@@ -1731,6 +1944,24 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/chungjung-d/blood-map"
                     kind: .Program
                     about: "Draws maps from MapLibre styles on the CPU, as pictures or in a window, with labels, 3D buildings, terrain and a globe."
+                },
+                Project {
+                    name: "lastra"
+                    url: "https://github.com/tedin7/lastra"
+                    kind: .Package
+                    about: "Pure-Blood DICOM Part 10 reader, window/level RGBA renderer, and PHI anonymizer with a WebAssembly target (not a medical device)."
+                },
+                Project {
+                    name: "monocle"
+                    url: "https://github.com/tedin7/monocle"
+                    kind: .Package
+                    about: "Pure-Blood client and protocol library for Left to Solve, LTS Wiki, and its rare-diseases knowledge graph."
+                },
+                Project {
+                    name: "pinch"
+                    url: "https://github.com/tedin7/pinch"
+                    kind: .Package
+                    about: "Pure-Blood exact rational interval arithmetic, polynomial enclosure evaluation, and certified claim verification."
                 },
             ]
         },
@@ -1858,6 +2089,18 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Keyword research, rank tracking, backlinks and site audits in the browser or over MCP, with paid data from treg.to."
                 },
+                Project {
+                    name: "setaccio-html"
+                    url: "https://github.com/tedin7/setaccio-html"
+                    kind: .Package
+                    about: "Pure-Blood deterministic HTML-to-Markdown, main-content, table, and metadata extractor with zero dependencies."
+                },
+                Project {
+                    name: "tratto"
+                    url: "https://github.com/tedin7/tratto"
+                    kind: .Package
+                    about: "Pure-Blood raster-to-SVG and ASCII DXF contour vectorizer with quantization, simplification, and Bezier smoothing."
+                },
             ]
         },
         Topic {
@@ -1878,6 +2121,20 @@ pub fn topics() -> Vec<Topic> {
                     about: "A component catalog for Blood Native, where each state of a component is a function in Blood that opens in the browser and on the phone."
                     skip: .Some("Needs Blood Native, which comes from npm.")
                 },
+                Project {
+                    name: "chiaro"
+                    url: "https://github.com/tedin7/chiaro"
+                    kind: .Program
+                    about: "Offline 99-language voice note transcriber and translator for Android built in Blood with phonema."
+                    skip: .Some("Android app requiring the Android NDK and NativeActivity host runtime.")
+                },
+                Project {
+                    name: "ottagono"
+                    url: "https://github.com/tedin7/ottagono"
+                    kind: .Program
+                    about: "Zero-Java Android GitHub client built in Blood with Material 3 theming, ETag caching, and unified diffs."
+                    skip: .Some("Android app requiring the Android NDK and NativeActivity host runtime.")
+                },
             ]
         },
         Topic {
@@ -1889,6 +2146,12 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/rishabhx29/serumui"
                     kind: .Package
                     about: "Component library for Blood's native UI package, with 151 components, six palettes, shaders, a registry and a browser showcase."
+                },
+                Project {
+                    name: "vetro"
+                    url: "https://github.com/tedin7/vetro"
+                    kind: .Package
+                    about: "Pure-Blood SSR web design system with light/dark themes, XSS-safe HTML component helpers, and GuideSpec JSON-LD rendering."
                 },
             ]
         },

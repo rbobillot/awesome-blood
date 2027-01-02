@@ -184,6 +184,8 @@ The status shows the latest result:
 | **[odst](https://github.com/jackbisceglia/odst)** | [@jackbisceglia](https://github.com/jackbisceglia) | 💻 Early engine that runs coding agent sessions and lets you follow them from several clients. | ✅ |
 | **[openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/272) |
 | **[rss2mcp](https://github.com/jamesward/rss2mcp)** | [@jamesward](https://github.com/jamesward) | 💻 MCP server that sends agents an event for each new item of an RSS or Atom feed. | ✅ |
+| **[sonora](https://github.com/tedin7/sonora)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood zero-I/O protocol codec, hibernate/resume session state machine, and micro-USD budget meter for the Gemini Live API. | ➖ |
+| **[superblood](https://github.com/yanstd888/superblood)** | [@yanstd888](https://github.com/yanstd888) | 💻 Pre-alpha coding agent harness in Blood with quota-aware routing, 429 fallback, Telegram control, scope-locked tools and secret redaction. | ➖ |
 | **[type-o](https://github.com/oorestisime/type-o)** | [@oorestisime](https://github.com/oorestisime) | 📦 Early library to call AI models from several providers through one interface, with tools and typed answers. | ✅ |
 
 ### 🧠 AI and search
@@ -213,6 +215,11 @@ The status shows the latest result:
 | **[bloody-tokens](https://github.com/mixlayer/bloody-tokens)** | [@mixlayer](https://github.com/mixlayer) | 💻 Terminal chat and API server that runs Qwen models on NVIDIA GPUs or the CPU. | ➖ |
 | **[bpe](https://github.com/superintelligenceco/bpe)** | [@superintelligenceco](https://github.com/superintelligenceco) | 📦 Pure-Blood tiktoken-compatible BPE tokenizer supporting cl100k_base, o200k_base, and r50k_base. | ✅ |
 | **[hnsw](https://github.com/superintelligenceco/hnsw)** | [@superintelligenceco](https://github.com/superintelligenceco) | 📦 Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index with SQ8 quantization. | ✅ |
+| **[ksearch](https://github.com/tedin7/ksearch)** | [@tedin7](https://github.com/tedin7) | 💻 Markdown full-text search engine and interactive knowledge-graph HTTP server. | ➖ |
+| **[mrouter](https://github.com/tedin7/mrouter)** | [@tedin7](https://github.com/tedin7) | 💻 Multi-port LoRA-switching HTTP/1.1 LLM router for llama-server and non-blocking epoll TCP port forwarder. | ➖ |
+| **[phonema](https://github.com/tedin7/phonema)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Whisper GGML speech-to-text inference engine and Q4_0 model compressor with zero FFI and zero host I/O. | ➖ |
+| **[phonema-mic](https://github.com/tedin7/phonema-mic)** | [@tedin7](https://github.com/tedin7) | 📦 Glue package connecting the mic audio driver and phonema for push-to-talk and energy-VAD offline speech input. | ➖ |
+| **[sillaba](https://github.com/tedin7/sillaba)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5, and BGE-M3 models. | ➖ |
 
 ### 🌐 APIs and networking
 
@@ -222,7 +229,6 @@ The status shows the latest result:
 | **[blood-dav](https://github.com/blood-labs/blood-dav)** | [@blood-labs](https://github.com/blood-labs) | 💻 Standalone WebDAV server for testing sync clients with files in memory or on disk. | ✅ |
 | **[blood-fetch](https://github.com/jamesward/blood-fetch)** | [@jamesward](https://github.com/jamesward) | 📦 Fetches URLs that users supply, blocking private addresses and limiting redirects, size and time, with its own TLS 1.2 client. | ✅ |
 | **[blood-jwt](https://github.com/jamesward/blood-jwt)** | [@jamesward](https://github.com/jamesward) | 📦 JSON Web Tokens with RSA and ECDSA verification, JWK Sets and remote key sets with rotation, with unaudited cryptography. | ✅ |
-| **[blood-mongo](https://github.com/tedin7/blood-mongo)** | [@tedin7](https://github.com/tedin7) | 📦 MongoDB client and BSON library without C code, for private networks as it has no TLS. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/259) |
 | **[blood-oath](https://github.com/baronunread/blood-oath)** | [@baronunread](https://github.com/baronunread) | 📦 Early accounts and sign-in for apps, with passwords, sessions and GitHub sign-in in SQLite or PostgreSQL, with unaudited cryptography. | ✅ |
 | **[blood-oauth](https://github.com/ericfode/blood-oauth)** | [@ericfode](https://github.com/ericfode) | 📦 OAuth 2.1 authorization server that follows the sign-in rules of the Model Context Protocol. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/260) |
 | **[blood-passkey](https://github.com/ericfode/blood-passkey)** | [@ericfode](https://github.com/ericfode) | 📦 Checks passkey registrations and sign-ins (WebAuthn level 3). | ✅ |
@@ -230,14 +236,20 @@ The status shows the latest result:
 | **[blood-spacemolt](https://github.com/ericfode/blood-spacemolt)** | [@ericfode](https://github.com/ericfode) | 📦 Typed messages for the WebSocket API of the game SpaceMolt, with a fake game to test against. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/261) |
 | **[Bloodcord](https://github.com/Logan9312/Bloodcord)** | [@Logan9312](https://github.com/Logan9312) | 📦 Discord bot library with typed slash commands, buttons and modals, automatic rate limiting and sharding, and an optional server cache. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/152) |
 | **[bloodrdp](https://github.com/orkuhh/bloodrdp)** | [@orkuhh](https://github.com/orkuhh) | 📦 Early Remote Desktop Protocol client library, with unaudited cryptography. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/258) |
+| **[bussola](https://github.com/tedin7/bussola)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH query builder, and SPF/DMARC/DKIM diagnostics with a WebAssembly target. | ➖ |
+| **[corrente](https://github.com/tedin7/corrente)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Miniflux v1 REST API client built on Blood's http.Client service seam. | ➖ |
 | **[discord.blood](https://github.com/infinitytmbots/discord.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Discord bot library with typed gateway events, slash commands, automatic sharding and optional Redis support. | ✅ |
 | **[hemogram](https://github.com/AmanoTeam/hemogram)** | [@AmanoTeam](https://github.com/AmanoTeam) | 📦 Experimental Telegram client library (MTProto 2.0), with unaudited cryptography. | ✅ |
 | **[inboxjot-blood](https://github.com/inboxjot/inboxjot-blood)** | [@inboxjot](https://github.com/inboxjot) | 📦 Experimental official SDK for the Inboxjot email API. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/262) |
 | **[JakubSokolowski/sanguine](https://github.com/JakubSokolowski/sanguine)** | [@JakubSokolowski](https://github.com/JakubSokolowski) | 💻 Distributed S3-compatible object store built on Raft, with deterministic simulation tests. | ✅ |
+| **[monolito](https://github.com/tedin7/monolito)** | [@tedin7](https://github.com/tedin7) | 📦 MongoDB client and BSON 1.1 library without C code or TLS, for private networks; SCRAM uses Blood's unaudited cryptography. | ➖ |
+| **[passaporto](https://github.com/tedin7/passaporto)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Google OAuth 2.0 Authorization Code with PKCE (S256) and signed cookie helpers, using unaudited cryptography. | ➖ |
+| **[Plasmaflow](https://github.com/ctrlaltship/plasmaflow)** | [@ctrlaltship](https://github.com/ctrlaltship) | 📦 Durable workflow SDK that replays completed steps and waits for timers, signals or approvals. | ➖ |
 | **[postshiba-blood](https://github.com/postshiba/postshiba-blood)** | [@postshiba](https://github.com/postshiba) | 📦 Experimental client for the PostShiba email API, with stubs to test sends offline. | ➖ |
 | **[sanguicord](https://github.com/orkuhh/sanguicord/tree/HEAD/core)** | [@orkuhh](https://github.com/orkuhh) | 📦 Discord bot library with typed events, slash commands, message builders and offline replay without system capabilities. | ✅ |
 | **[sanguicord.live](https://github.com/orkuhh/sanguicord/tree/HEAD/live)** | [@orkuhh](https://github.com/orkuhh) | 📦 Native Discord Gateway and REST transport for Sanguicord with session resume and rate limits, using Blood’s experimental, unaudited TLS. | ✅ |
 | **[socketio](https://github.com/JellyPork/blood-socketio)** | [@JellyPork](https://github.com/JellyPork) | 📦 Socket.IO server and client that works with the official JavaScript packages. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/256) |
+| **[squillo](https://github.com/tedin7/squillo)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Web Push library implementing RFC 8291 aes128gcm encryption and RFC 8292 VAPID ES256 authentication, with unaudited cryptography. | ➖ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/170) |
 | **[Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds)** | [@yuriharrison](https://github.com/yuriharrison) | 📦 Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs. | ✅ |
@@ -257,6 +269,7 @@ The status shows the latest result:
 | **[lens](https://github.com/AksharP5/lens)** | [@AksharP5](https://github.com/AksharP5) | 💻 Turns a short Playwright script into a demo video, with zooms, pointer and captions. | ✅ |
 | **[rebound](https://github.com/kkondaurov/rebound)** | [@kkondaurov](https://github.com/kkondaurov) | 💻 Browser synthesizer where bouncing balls pluck strings, with matching Blood and Rust engines to compare. | ✅ |
 | **[seal](https://github.com/sxndmxn/seal)** | [@sxndmxn](https://github.com/sxndmxn) | 💻 Turns a word into sound and a pattern of grains on a vibrating plate, in the browser. | ✅ |
+| **[soglia](https://github.com/tedin7/soglia)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood zero-I/O speech activity gate, pre-roll PCM ring buffer, and fuzzy Italian/English wake-word matcher. | ➖ |
 | **[the-last-elevator](https://github.com/Adolanium/the-last-elevator)** | [@Adolanium](https://github.com/Adolanium) | 💻 Forty-five second film whose frames are all computed by a path tracer. | ✅ |
 | **[vial](https://github.com/bentsignal/vial)** | [@bentsignal](https://github.com/bentsignal) | 💻 Records games or the desktop on Windows 11, and saves the last minutes with a hotkey. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/263) |
 
@@ -296,16 +309,20 @@ The status shows the latest result:
 | **[bwho](https://github.com/gonzalogjuka/bwho)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a file or folder on Windows, and closes it after asking. | ➖ |
 | **[cadaver](https://github.com/Archee-Studio/cadaver)** | [@Archee-Studio](https://github.com/Archee-Studio) | 💻 Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files. | ✅ |
 | **[ccsync](https://github.com/aoprisan/ccsync)** | [@aoprisan](https://github.com/aoprisan) | 💻 Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography. | ✅ |
+| **[clotwall](https://github.com/tedin7/clotwall)** | [@tedin7](https://github.com/tedin7) | 💻 Linux intrusion-prevention daemon with a linear-time DFA matcher and atomic kernel nftables sets. | ➖ |
+| **[coldblood](https://github.com/0motionguy/coldblood)** | [@0motionguy](https://github.com/0motionguy) | 💻 Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly. | ➖ |
 | **[eda](https://github.com/ashaney/eda)** | [@ashaney](https://github.com/ashaney) | 💻 Three-pane file manager with previews and Git support. | ✅ |
 | **[envbro](https://github.com/nicolasLuduena/envbro)** | [@nicolasLuduena](https://github.com/nicolasLuduena) | 💻 Encrypted local vault for development keys that can inject them into commands, with unaudited cryptography. | ✅ |
 | **[FelineStateMachine/bsed](https://github.com/FelineStateMachine/bsed)** | [@FelineStateMachine](https://github.com/FelineStateMachine) | 💻 Streaming sed that follows POSIX, with modes for GNU and macOS scripts. | ✅ |
 | **[hemo](https://github.com/G9Pedro/hemo)** | [@G9Pedro](https://github.com/G9Pedro) | 💻 Small Windows tools to edit files, take screenshots and inspect processes. | ✅ |
 | **[pdfblood](https://github.com/ohernandezdev/pdfblood)** | [@ohernandezdev](https://github.com/ohernandezdev) | 💻 Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms. | ✅ |
+| **[polso](https://github.com/tedin7/polso)** | [@tedin7](https://github.com/tedin7) | 💻 Interactive Linux process viewer in the spirit of htop, built on Blood's terminal package. | ➖ |
 | **[Pulse](https://github.com/ANSHSINGH050404/Pulse)** | [@ANSHSINGH050404](https://github.com/ANSHSINGH050404) | 💻 System monitor for Linux, with CPU, memory, network, GPU and processes. | ✅ |
 | **[sennctl](https://github.com/binoverfl0w/sennctl)** | [@binoverfl0w](https://github.com/binoverfl0w) | 💻 Unofficial Linux control of Sennheiser MOMENTUM 5 headphones, from noise control to equalizer. | ✅ |
 | **[sheepit-cli](https://github.com/Microck/sheepit-cli)** | [@Microck](https://github.com/Microck) | 💻 Unofficial client for the SheepIt render farm, to render Blender frames and submit projects. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/84) |
 | **[smrdotgg/bdiff](https://github.com/smrdotgg/bdiff)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU diff with the same options and output formats. | ✅ |
 | **[smrdotgg/bsed](https://github.com/smrdotgg/bsed)** | [@smrdotgg](https://github.com/smrdotgg) | 💻 Rewrite of GNU sed 4.9 with the same options and output. | ✅ |
+| **[sonda](https://github.com/tedin7/sonda)** | [@tedin7](https://github.com/tedin7) | 💻 Multi-protocol healthcheck prober CLI and daemon for HTTP, TCP, Redis, PostgreSQL, and MongoDB. | ➖ |
 | **[ttb59](https://github.com/nathabonfim59/ttb59)** | [@nathabonfim59](https://github.com/nathabonfim59) | 💻 Early terminal workbench whose shells keep running when its window closes. | ✅ |
 | **[undermind](https://github.com/eznix86/undermind)** | [@eznix86](https://github.com/eznix86) | 💻 Process manager that runs a Procfile and cron jobs, and reaps zombies as PID 1 in containers. | ✅ |
 | **[zoxblood](https://github.com/isturiz/zoxblood)** | [@isturiz](https://github.com/isturiz) | 💻 Jumps to the directories you use most, a port of zoxide that shares its database and understands typos. | ✅ |
@@ -321,7 +338,9 @@ The status shows the latest result:
 | **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/198) |
 | **[linq](https://github.com/dzmitrys-dev/linq-blood-lang)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 📦 Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL. | ✅ |
 | **[mongo](https://github.com/infinitytmbots/mongo.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 A MongoDB client for Blood Lang. | ✅ |
+| **[pgcblock](https://github.com/tedin7/pgcblock)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood columnar ZSTD micro-block codec (BCBLK2) for PostgreSQL STORAGE EXTERNAL slicing and 128-bit BLAKE3 multiset hashing. | ➖ |
 | **[slaughter](https://github.com/oorestisime/slaughterhouse)** | [@oorestisime](https://github.com/oorestisime) | 💻 ClickHouse client for the terminal, with live server monitoring and query diagnosis, built on a native-protocol library in the same repository. | ✅ |
+| **[tardigrade](https://github.com/tedin7/tardigrade)** | [@tedin7](https://github.com/tedin7) | 💻 Read-only SSH slow-query and slow-page monitor for PostgreSQL, ClickHouse, MongoDB, and Redis. | ➖ |
 
 ### 🧪 Demos and experiments
 
@@ -360,6 +379,7 @@ The status shows the latest result:
 | **[napkin](https://github.com/inxilpro/napkin)** | [@inxilpro](https://github.com/inxilpro) | 💻 Notepad calculator for macOS that answers math typed in plain words. | ✅ |
 | **[omashop](https://github.com/ferdousbhai/omashop)** | [@ferdousbhai](https://github.com/ferdousbhai) | 💻 Native shopping app and CLI for Linux (Vulkan) and macOS (Metal) with curated animal-free picks, clipboard visual search across Shopify Global Catalog, and local price-drop alerts. | ➖ |
 | **[opah](https://github.com/regueiroangel/opah)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 File manager with previews and tags, ported from rustyfiles. | ✅ |
+| **[pake-blood](https://github.com/AkashPriyadarshii/pake-blood)** | [@AkashPriyadarshii](https://github.com/AkashPriyadarshii) | 💻 Turns a web page into a small Windows 11 desktop app that uses WebView2 and can be suspended in the tray. | ➖ |
 | **[pdfeditor-macos](https://github.com/danxvv/pdfeditor-macos)** | [@danxvv](https://github.com/danxvv) | 💻 Edits, adds, moves and deletes the text of PDF files on a Mac. | ➖ |
 | **[pipedown](https://github.com/saeedvaziry/pipedown)** | [@saeedvaziry](https://github.com/saeedvaziry) | 💻 Mutes every microphone of a Mac when you squeeze the stem of your AirPods. | ✅ |
 | **[Platelet](https://github.com/markshenouda/Platelet)** | [@markshenouda](https://github.com/markshenouda) | 💻 Controls a Mac by voice, with local speech recognition and planning. | ➖ |
@@ -373,6 +393,7 @@ The status shows the latest result:
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[bleet](https://github.com/maria-rcks/bleet)** | [@maria-rcks](https://github.com/maria-rcks) | 💻 Early tool that runs a job on whichever of your machines has room. | ✅ |
+| **[Bloath](https://github.com/komplexkonjugat/bloath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs. | ➖ |
 | **[blood-actionlint](https://github.com/yuseferi/blood-actionlint)** | [@yuseferi](https://github.com/yuseferi) | 💻 Checks GitHub Actions workflow files, with actionlint's messages. | ✅ |
 | **[blood-flake](https://github.com/itsethandev/blood-flake)** | [@itsethandev](https://github.com/itsethandev) | 💻 Nix flake that packages the Blood compiler and standard library for x86-64 Linux. | ➖ |
 | **[blood-hadolint](https://github.com/yuseferi/blood-hadolint)** | [@yuseferi](https://github.com/yuseferi) | 💻 Finds common mistakes in Dockerfiles, using hadolint's rule codes. | ✅ |
@@ -393,19 +414,24 @@ The status shows the latest result:
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
 | **[BReview](https://github.com/raheelriax/breview)** | [@raheelriax](https://github.com/raheelriax) | 💻 Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff. | ➖ |
 | **[buildpack-blood](https://github.com/jamesward/buildpack-blood)** | [@jamesward](https://github.com/jamesward) | 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. | ➖ |
+| **[capsula](https://github.com/tedin7/capsula)** | [@tedin7](https://github.com/tedin7) | 📦 Linux mount-namespace enclosures, irreversible capability drop, privilege switching, and clean execve bindings. | ➖ |
+| **[carapace](https://github.com/tedin7/carapace)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood static inspector for Android APK, Binary XML (AXML), and DEX headers with zero FFI. | ➖ |
 | **[cicatrix](https://github.com/elcoosp/cicatrix)** | [@elcoosp](https://github.com/elcoosp) | 📦 Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff. | ✅ |
 | **[coag](https://github.com/elcoosp/coag)** | [@elcoosp](https://github.com/elcoosp) | 📦 Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses. | ✅ |
 | **[curdle](https://github.com/RefuseOdd/curdle)** | [@RefuseOdd](https://github.com/RefuseOdd) | 💻 Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. | ✅ |
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
 | **[fleam](https://github.com/regueiroangel/fleam)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Makes SVG files smaller, as a port of the default preset of SVGO. | ✅ |
 | **[hemadoc](https://github.com/rbobillot/hemadoc)** | [@rbobillot](https://github.com/rbobillot) | 💻 Makes documentation sites from READMEs and code, with snippets linked to their source. | ✅ |
-| **[komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs. | ➖ |
+| **[midollo](https://github.com/tedin7/midollo)** | [@tedin7](https://github.com/tedin7) | 💻 Freestanding AArch64 Blood subsystems for Linux vmlinux and a compile-time kernel verification SDK. | ➖ |
 | **[Onik97/blood-transfusion](https://github.com/Onik97/blood-transfusion)** | [@Onik97](https://github.com/Onik97) | 💻 Experiment that builds Blood programs for Windows and macOS from Linux, with Zig as the linker. | ✅ |
+| **[parity](https://github.com/tedin7/parity)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood component-by-component visual and design-token parity comparator with contact sheets and audit reports. | ➖ |
+| **[pharos](https://github.com/tedin7/pharos)** | [@tedin7](https://github.com/tedin7) | 💻 Single-binary web performance, accessibility, and SEO auditor with a Lantern DAG simulator and WebAssembly core. | ➖ |
 | **[snippets](https://github.com/lamg/snippets)** | [@lamg](https://github.com/lamg) | 💻 Language server that completes code snippets, made for Helix. | ✅ |
 | **[stagehand](https://github.com/dass-blood/stagehand)** | [@dass-blood](https://github.com/dass-blood) | 💻 Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree. | ✅ |
 | **[stark-blood](https://github.com/starkwm/stark-blood)** | [@starkwm](https://github.com/starkwm) | 📦 Libraries for macOS system services, such as global hotkeys and application changes. | ➖ |
 | **[tfscan](https://github.com/shramanb113/tfscan-blood)** | [@shramanb113](https://github.com/shramanb113) | 💻 Scans AWS Terraform with 375 checks ported from checkov, and cannot use the network. | ✅ |
 | **[thrombin](https://github.com/elcoosp/thrombin)** | [@elcoosp](https://github.com/elcoosp) | 📦 Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI. | ✅ |
+| **[valet](https://github.com/tedin7/valet)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Google Colab GPU/TPU runtime allocator and assignment-reconciliation state machine. | ➖ |
 | **[violet-blood](https://github.com/third774/violet-blood)** | [@third774](https://github.com/third774) | 📦 Experimental SDK for writing small native VioletOS apps. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/26) |
 | **[wes/bloodbank](https://github.com/wes/bloodbank)** | [@wes](https://github.com/wes) | 💻 Indexes every public package manifest on GitHub, and serves a site with capability badges and generated API docs. | ✅ |
 
@@ -449,6 +475,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[blood-docx](https://github.com/aloki-alok/blood-docx)** | [@aloki-alok](https://github.com/aloki-alok) | 💻 Converts Word, Excel and PowerPoint files to Markdown and HTML, from the command line, Python, Node.js or the browser. | ➖ |
 | **[blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter)** | [@raythurman2386](https://github.com/raythurman2386) | 📦 Reads flat YAML-style frontmatter from notes. | ✅ |
 | **[blood-lychee](https://github.com/yuseferi/blood-lychee)** | [@yuseferi](https://github.com/yuseferi) | 💻 Finds broken links between files and headings in Markdown, without using the network. | ✅ |
 | **[bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn)** | [@Mvrxel](https://github.com/Mvrxel) | 💻 CommonMark to HTML renderer that passes all the CommonMark 0.31.2 examples. | ✅ |
@@ -459,6 +486,8 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[chiaro](https://github.com/tedin7/chiaro)** | [@tedin7](https://github.com/tedin7) | 💻 Offline 99-language voice note transcriber and translator for Android built in Blood with phonema. | ➖ |
+| **[ottagono](https://github.com/tedin7/ottagono)** | [@tedin7](https://github.com/tedin7) | 💻 Zero-Java Android GitHub client built in Blood with Material 3 theming, ETag caching, and unified diffs. | ➖ |
 | **[rubrica](https://github.com/caionunespn/rubrica)** | [@caionunespn](https://github.com/caionunespn) | 💻 A component catalog for Blood Native, where each state of a component is a function in Blood that opens in the browser and on the phone. | ➖ |
 | **[rubro](https://github.com/caionunespn/rubro)** | [@caionunespn](https://github.com/caionunespn) | 📦 UI components for Blood Native and blood-web that a command copies into your app, so you can edit them. | ➖ |
 
@@ -474,6 +503,9 @@ The status shows the latest result:
 | **[bloodvh](https://github.com/lassenordahl/bloodvh)** | [@lassenordahl](https://github.com/lassenordahl) | 📦 Raycasts, closest points and collision tests for triangle meshes. | ✅ |
 | **[gyrase](https://github.com/zaydiscold/gyrase)** | [@zaydiscold](https://github.com/zaydiscold) | 💻 Searches, aligns, translates and cleans up DNA and protein files. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/273) |
 | **[hematite](https://github.com/desboisGIT/hematite)** | [@desboisGIT](https://github.com/desboisGIT) | 📦 NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products. | ✅ |
+| **[lastra](https://github.com/tedin7/lastra)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood DICOM Part 10 reader, window/level RGBA renderer, and PHI anonymizer with a WebAssembly target (not a medical device). | ➖ |
+| **[monocle](https://github.com/tedin7/monocle)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood client and protocol library for Left to Solve, LTS Wiki, and its rare-diseases knowledge graph. | ➖ |
+| **[pinch](https://github.com/tedin7/pinch)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood exact rational interval arithmetic, polynomial enclosure evaluation, and certified claim verification. | ➖ |
 | **[rhumb-tiler](https://github.com/swork1/rhumb-tiler)** | [@swork1](https://github.com/swork1) | 💻 Early vector tile builder that writes points from GeoJSON and CSV to MBTiles. | ✅ |
 
 ### 🪟 User interface
@@ -481,23 +513,32 @@ The status shows the latest result:
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[serumui](https://github.com/rishabhx29/serumui)** | [@rishabhx29](https://github.com/rishabhx29) | 📦 Component library for Blood's native UI package, with 151 components, six palettes, shaders, a registry and a browser showcase. | ✅ |
+| **[vetro](https://github.com/tedin7/vetro)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood SSR web design system with light/dark themes, XSS-safe HTML component helpers, and GuideSpec JSON-LD rendering. | ➖ |
 
 ### 🧰 Utilities
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[accento](https://github.com/tedin7/accento)** | [@tedin7](https://github.com/tedin7) | 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents. | ➖ |
+| **[argine](https://github.com/tedin7/argine)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood ALTCHA-compatible SHA-256 proof-of-work challenge generator, solver, and verifier with a WebAssembly target, using unaudited cryptography. | ➖ |
 | **[blood-brotli](https://github.com/arch-fan/blood-brotli)** | [@arch-fan](https://github.com/arch-fan) | 📦 Brotli encoder with levels 0 to 11, streams and dictionaries, also usable as a C library. | ✅ |
-| **[blood-nfd](https://github.com/tedin7/blood-nfd)** | [@tedin7](https://github.com/tedin7) | 📦 Normalizes Unicode text to NFD, and folds it for searches that ignore case and accents. | ✅ |
 | **[blutwurst](https://github.com/fnumatic/blutwurst)** | [@fnumatic](https://github.com/fnumatic) | 📦 Parses and writes KDL v2 documents. | ✅ |
+| **[calco](https://github.com/tedin7/calco)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood parser and converter toolkit for DXF, STL, OBJ, DBF, and RTF formats with a WebAssembly target. | ➖ |
+| **[ceralacca](https://github.com/tedin7/ceralacca)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with a WebAssembly target. | ➖ |
 | **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/188) |
 | **[fibrine](https://github.com/elcoosp/fibrine)** | [@elcoosp](https://github.com/elcoosp) | 📦 CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language. | ✅ |
 | **[glotte](https://github.com/elcoosp/glotte)** | [@elcoosp](https://github.com/elcoosp) | 📦 CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing. | ✅ |
 | **[humanize](https://github.com/infinitytmbots/humanize.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Formats and parses human-readable numbers, sizes and durations, and displays relative times. | ✅ |
 | **[libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Port of Google's libphonenumber that parses, validates and formats phone numbers of every country. | ✅ |
+| **[libretto](https://github.com/tedin7/libretto)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood EPUB 2.0 and 3.0 builder, inspector, and Markdown-to-EPUB converter. | ➖ |
+| **[netexpress](https://github.com/tedin7/netexpress)** | [@tedin7](https://github.com/tedin7) | 📦 Streaming European NeTEx rail timetable reader and GTFS writer in pure Blood. | ➖ |
 | **[nldate](https://github.com/JellyPork/blood-nldate)** | [@JellyPork](https://github.com/JellyPork) | 📦 Finds dates, times and ranges in English and Spanish text. | ✅ |
 | **[openhours-blood](https://github.com/chneau/openhours-blood)** | [@chneau](https://github.com/chneau) | 📦 Parses and queries a subset of the OpenStreetMap opening hours format. | ✅ |
 | **[parla-blood](https://github.com/parlajs/parla-blood)** | [@parlajs](https://github.com/parlajs) | 📦 Experimental localized messages that are checked when the program compiles. | ✅ |
+| **[pellicola](https://github.com/tedin7/pellicola)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood EXIF, IPTC, and XMP metadata reader and lossless stripper for JPEG, PNG, and WebP with a WebAssembly target. | ➖ |
 | **[refine](https://github.com/Dava96/refine)** | [@Dava96](https://github.com/Dava96) | 📦 Packs struct fields into fewer bits using refinement types, fixed-length text and string patterns. | ✅ |
+| **[striscia](https://github.com/tedin7/striscia)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood 1D barcode encoder for EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 with SVG and bitmap output and a WebAssembly target. | ➖ |
+| **[torchio](https://github.com/tedin7/torchio)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood PDF 1.7 vector writer, lossless MediaBox cropper, metadata stripper, and ToUnicode CMap decoder with a WebAssembly target. | ➖ |
 | **[uap-blood](https://github.com/Siemko/uap-blood)** | [@Siemko](https://github.com/Siemko) | 📦 Detects browsers, operating systems and devices from user agent strings, as a port of uap-go. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/268) |
 | **[uuid](https://github.com/superintelligenceco/uuid)** | [@superintelligenceco](https://github.com/superintelligenceco) | 📦 Zero-allocation RFC 9562 UUID (v4/v5/v7), ULID, and NanoID library for Blood. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/28) |
 
@@ -524,6 +565,8 @@ The status shows the latest result:
 | **[html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Cleans untrusted HTML against an allowlist to prevent XSS. | ✅ |
 | **[kardio](https://github.com/dzmitrys-dev/kardio)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 💻 Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches. | ✅ |
 | **[keel](https://github.com/404khai/keel)** | [@404khai](https://github.com/404khai) | 💻 Platform for back-office web apps that compile to one program, with SQLite and PDF included. | ✅ |
+| **[setaccio-html](https://github.com/tedin7/setaccio-html)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood deterministic HTML-to-Markdown, main-content, table, and metadata extractor with zero dependencies. | ➖ |
+| **[tratto](https://github.com/tedin7/tratto)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood raster-to-SVG and ASCII DXF contour vectorizer with quantization, simplification, and Bezier smoothing. | ➖ |
 
 <!-- end of community projects -->
 
