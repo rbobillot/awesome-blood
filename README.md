@@ -179,7 +179,7 @@ The status shows the latest result:
 | **[bloodwall](https://github.com/yanstd888/bloodwall)** | [@yanstd888](https://github.com/yanstd888) | 💻 Local firewall between a coding agent and the model: secret redaction, credential guard, MCP scan with hash pins. | ✅ |
 | **[bloody-agents](https://github.com/hlix-ai/bloody-agents)** | [@hlix-ai](https://github.com/hlix-ai) | 📦 Blood-native framework for durable agents, workflows and graphs that runs the same code natively and on Cloudflare Workers, Vercel, Netlify and Deno. | ✅ |
 | **[jamesward/blood-mcp](https://github.com/jamesward/blood-mcp)** | [@jamesward](https://github.com/jamesward) | 📦 Model Context Protocol servers and clients over stdio and HTTP, with the Tasks, Skills and MCP Apps extensions and authorization. | ✅ |
-| **[mcp-blood](https://github.com/phil65/mcp-blood)** | [@phil65](https://github.com/phil65) | 📦 Experimental Model Context Protocol servers and clients, over stdio and HTTP. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/271) |
+| **[mcp-blood](https://github.com/phil65/mcp-blood)** | [@phil65](https://github.com/phil65) | 📦 Experimental Model Context Protocol servers and clients, over stdio and HTTP. | ✅ |
 | **[mcp-blood-sdk](https://github.com/reality-tunnel/mcp-blood-sdk)** | [@reality-tunnel](https://github.com/reality-tunnel) | 📦 Model Context Protocol SDK for servers and clients, with the Tasks and Events extensions and OAuth. | ✅ |
 | **[odst](https://github.com/jackbisceglia/odst)** | [@jackbisceglia](https://github.com/jackbisceglia) | 💻 Early engine that runs coding agent sessions and lets you follow them from several clients. | ✅ |
 | **[openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk)** | [@oieduardorabelo](https://github.com/oieduardorabelo) | 📦 Unofficial OpenRouter SDK, from chat and streaming to embeddings, images and audio. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/272) |
@@ -252,7 +252,7 @@ The status shows the latest result:
 | **[squillo](https://github.com/tedin7/squillo)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood Web Push library implementing RFC 8291 aes128gcm encryption and RFC 8292 VAPID ES256 authentication, with unaudited cryptography. | ✅ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | ✅ |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/170) |
-| **[Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds)** | [@yuriharrison](https://github.com/yuriharrison) | 📦 Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs. | ✅ |
+| **[Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds)** | [@yuriharrison](https://github.com/yuriharrison) | 📦 Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/289) |
 
 ### 🎬 Audio and video
 
@@ -284,7 +284,7 @@ The status shows the latest result:
 | **[bdupes](https://github.com/gonzalogjuka/bdupes)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Finds files with the same content on Windows, without changing or deleting anything. | ➖ |
 | **[bleedhix](https://github.com/kulmicas/bleedhix)** | [@kulmicas](https://github.com/kulmicas) | 💻 Modal text editor for the terminal, with Helix-style keys. | ✅ |
 | **[bless](https://github.com/hyein-cbio/bless)** | [@hyein-cbio](https://github.com/hyein-cbio) | 💻 Terminal pager for plain text and BGZF-compressed files. | ✅ |
-| **[blood-adb-client](https://github.com/milesegan/blood-adb-client)** | [@milesegan](https://github.com/milesegan) | 💻 Android Debug Bridge client and library, ported from adb_client. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/264) |
+| **[blood-adb-client](https://github.com/milesegan/blood-adb-client)** | [@milesegan](https://github.com/milesegan) | 💻 Android Debug Bridge client and library, ported from adb_client. | ✅ |
 | **[blood-pressure](https://github.com/fedeya/blood-pressure)** | [@fedeya](https://github.com/fedeya) | 💻 Shows the CPU load of a Mac or a process as a heart monitor. | ➖ |
 | **[blood-transfusion](https://github.com/robzilla1738/blood-transfusion)** | [@robzilla1738](https://github.com/robzilla1738) | 💻 Sends encrypted files to another computer with a short code, compatible with magic-wormhole. | ✅ |
 | **[bloodcat](https://github.com/jezzerstudio/bloodcat)** | [@jezzerstudio](https://github.com/jezzerstudio) | 💻 Prints files with line numbers and syntax highlighting, a small bat clone. | ✅ |
@@ -446,7 +446,7 @@ The status shows the latest result:
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
 | **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ✅ |
-| **[bloodengine](https://github.com/4cecoder/bloodengine)** | [@4cecoder](https://github.com/4cecoder) | 💻 3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/267) |
+| **[bloodengine](https://github.com/4cecoder/bloodengine)** | [@4cecoder](https://github.com/4cecoder) | 💻 3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in. | ✅ |
 | **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ✅ |
 | **[bloodquake](https://github.com/ilyasakin/bloodquake)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly. | ✅ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
@@ -502,7 +502,7 @@ The status shows the latest result:
 | **[blood-math3d](https://github.com/yusakman/blood-math3d)** | [@yusakman](https://github.com/yusakman) | 📦 Column-major matrices, vectors, quaternions and a spherical camera rig for 3D math, with no dependencies. | ✅ |
 | **[bloodsheds](https://github.com/raythurman2386/bloodsheds)** | [@raythurman2386](https://github.com/raythurman2386) | 📦 Computes water flow, catchments and river networks from elevation data, as a port of pysheds. | ✅ |
 | **[bloodvh](https://github.com/lassenordahl/bloodvh)** | [@lassenordahl](https://github.com/lassenordahl) | 📦 Raycasts, closest points and collision tests for triangle meshes. | ✅ |
-| **[gyrase](https://github.com/zaydiscold/gyrase)** | [@zaydiscold](https://github.com/zaydiscold) | 💻 Searches, aligns, translates and cleans up DNA and protein files. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/273) |
+| **[gyrase](https://github.com/zaydiscold/gyrase)** | [@zaydiscold](https://github.com/zaydiscold) | 💻 Searches, aligns, translates and cleans up DNA and protein files. | ✅ |
 | **[hematite](https://github.com/desboisGIT/hematite)** | [@desboisGIT](https://github.com/desboisGIT) | 📦 NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products. | ✅ |
 | **[lastra](https://github.com/tedin7/lastra)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood DICOM Part 10 reader, window/level RGBA renderer, and PHI anonymizer with a WebAssembly target (not a medical device). | ✅ |
 | **[monocle](https://github.com/tedin7/monocle)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood client and protocol library for Left to Solve, LTS Wiki, and its rare-diseases knowledge graph. | ✅ |
@@ -526,7 +526,7 @@ The status shows the latest result:
 | **[blutwurst](https://github.com/fnumatic/blutwurst)** | [@fnumatic](https://github.com/fnumatic) | 📦 Parses and writes KDL v2 documents. | ✅ |
 | **[calco](https://github.com/tedin7/calco)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood parser and converter toolkit for DXF, STL, OBJ, DBF, and RTF formats with a WebAssembly target. | ✅ |
 | **[ceralacca](https://github.com/tedin7/ceralacca)** | [@tedin7](https://github.com/tedin7) | 📦 Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with a WebAssembly target. | ✅ |
-| **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/188) |
+| **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | ✅ |
 | **[fibrine](https://github.com/elcoosp/fibrine)** | [@elcoosp](https://github.com/elcoosp) | 📦 CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language. | ✅ |
 | **[glotte](https://github.com/elcoosp/glotte)** | [@elcoosp](https://github.com/elcoosp) | 📦 CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing. | ✅ |
 | **[humanize](https://github.com/infinitytmbots/humanize.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Formats and parses human-readable numbers, sizes and durations, and displays relative times. | ✅ |
