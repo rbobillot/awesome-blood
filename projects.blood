@@ -1617,6 +1617,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Platform for back-office web apps that compile to one program, with SQLite and PDF included."
                 },
+                Project {
+                    name: "kardio"
+                    url: "https://github.com/dzmitrys-dev/kardio"
+                    kind: .Program
+                    about: "Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches."
+                },
             ]
         },
         Topic {
