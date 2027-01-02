@@ -331,6 +331,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Standalone WebDAV server for testing sync clients with files in memory or on disk."
                 },
+                Project {
+                    name: "Tokiobleeds"
+                    url: "https://github.com/yuriharrison/Tokiobleeds"
+                    kind: .Package
+                    about: "Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs."
+                },
             ]
         },
         Topic {
