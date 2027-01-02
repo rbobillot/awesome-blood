@@ -449,6 +449,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[blood-docx](https://github.com/aloki-alok/blood-docx)** | [@aloki-alok](https://github.com/aloki-alok) | 💻 Converts Word, Excel and PowerPoint files to Markdown and HTML, from the command line, Python, Node.js or the browser. | ➖ |
 | **[blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter)** | [@raythurman2386](https://github.com/raythurman2386) | 📦 Reads flat YAML-style frontmatter from notes. | ✅ |
 | **[blood-lychee](https://github.com/yuseferi/blood-lychee)** | [@yuseferi](https://github.com/yuseferi) | 💻 Finds broken links between files and headings in Markdown, without using the network. | ✅ |
 | **[bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn)** | [@Mvrxel](https://github.com/Mvrxel) | 💻 CommonMark to HTML renderer that passes all the CommonMark 0.31.2 examples. | ✅ |
