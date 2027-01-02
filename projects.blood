@@ -981,6 +981,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "Makes menu bar and tray apps for macOS, Windows and Linux, with menus, notifications and windows."
                 },
+                Project {
+                    name: "drip"
+                    url: "https://github.com/kriai/drip"
+                    kind: .Program
+                    about: "Push-to-talk dictation for macOS that types what you say at the cursor."
+                    skip: .Some("Needs macOS.")
+                },
             ]
         },
         Topic {
