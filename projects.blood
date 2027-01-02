@@ -1113,6 +1113,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Push-to-talk dictation for macOS that types what you say at the cursor."
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "Mochi"
+                    url: "https://github.com/hatif03/mochi"
+                    kind: .Program
+                    about: "Free, offline push-to-talk dictation app for Windows, macOS and Linux, written in Blood on Telegram's TinyASR speech models."
+                    path: .Some("app")
+                },
             ]
         },
         Topic {
