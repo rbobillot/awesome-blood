@@ -71,7 +71,7 @@ jobs:
             | [inputs | split("\t") | {name: .[0], kind: .[1], url: .[2], path: .[3], skip: .[4]} | select(.skip == "") | del(.skip)
               | .listed = ([.name, .url] | IN($listed[]))]
             # GitHub accepts at most 256 jobs in a matrix, so the projects are in groups.
-            | [range(0; length; 200) as $i | .[$i:$i + 200]]' \
+            | [range(0; length; 200) as $i | {name: "group \($i / 200 + 1)", projects: .[$i:$i + 200]}]' \
             "$RUNNER_TEMP/new.tsv" | sed 's/^/projects=/' >> "$GITHUB_OUTPUT"
           awk -F '\t' '$5 != "" { print "- Not tested: " $1 ". " $5 }' "$RUNNER_TEMP/new.tsv" >> "$GITHUB_STEP_SUMMARY"
       # Every review uses the same container. It is built again each week, to update its packages.
@@ -107,12 +107,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        projects: ${{ fromJSON(needs.list.outputs.projects) }}
-    name: review
+        group: ${{ fromJSON(needs.list.outputs.projects) }}
+    name: ${{ matrix.group.name }}
     cache-mode: read # The code of a project must not change the container of the next runs.
     uses: ./.github/workflows/review.yml
     with:
-      projects: ${{ toJSON(matrix.projects) }}
+      projects: ${{ toJSON(matrix.group.projects) }}
       version: ${{ needs.list.outputs.version }}
       image: ${{ needs.list.outputs.image }}
 

@@ -9,8 +9,8 @@ repo="$GITHUB_REPOSITORY"
 run="$GITHUB_SERVER_URL/$repo/actions/runs/$GITHUB_RUN_ID"
 compare="$GITHUB_SERVER_URL/$repo/compare"
 
-# The name of a job starts with the one of its group: `review / NAME`.
-gh api --paginate "repos/$repo/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" --jq '.jobs[]' | jq -s 'map(.name |= ltrimstr("review / "))' > "$work/jobs.json"
+# The name of a job starts with the one of its group: `group 1 / NAME`.
+gh api --paginate "repos/$repo/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" --jq '.jobs[]' | jq -s 'map(.name |= sub("^.* / "; ""))' > "$work/jobs.json"
 gh label create project-status --repo "$repo" --force --description "Weekly checks of the community projects" --color FBCA04
 gh issue list --repo "$repo" --label project-status --state open --limit 500 --json number,title,url > "$work/issues.json"
 
