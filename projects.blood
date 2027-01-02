@@ -792,12 +792,6 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Multi-protocol healthcheck prober CLI and daemon for HTTP, TCP, Redis, PostgreSQL, and MongoDB."
                 },
-                Project {
-                    name: "stallwatch"
-                    url: "https://github.com/tedin7/stallwatch"
-                    kind: .Program
-                    about: "Progress-aware Linux process supervisor, stall detector, and pre-kill forensic autopsy CLI."
-                },
             ]
         },
         Topic {
@@ -1048,7 +1042,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "pake-blood"
                     url: "https://github.com/AkashPriyadarshii/pake-blood"
                     kind: .Program
-                    about: "Wraps any URL into a 98.5 KiB Windows 11 desktop app using Blood v0.0.30 and a pure C23 WebView2 host with Zero-RAM tray suspend."
+                    about: "Turns a web page into a small Windows 11 desktop app that uses WebView2 and can be suspended in the tray."
                     skip: .Some("Needs Windows.")
                 },
                 Project {
@@ -1392,12 +1386,6 @@ pub fn topics() -> Vec<Topic> {
                     url: "https://github.com/tedin7/pharos"
                     kind: .Program
                     about: "Single-binary web performance, accessibility, and SEO auditor with a Lantern DAG simulator and WebAssembly core."
-                },
-                Project {
-                    name: "sigillo"
-                    url: "https://github.com/tedin7/sigillo"
-                    kind: .Package
-                    about: "Linux Landlock LSM (ABI v1-v6) bindings for filesystem and TCP port self-sandboxing, with a fake backend for tests."
                 },
                 Project {
                     name: "valet"
@@ -1813,12 +1801,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "MCP server that sends agents an event for each new item of an RSS or Atom feed."
                 },
-                Project  {
-                    name: "superblood"                    
+                Project {
+                    name: "superblood"
                     url: "https://github.com/yanstd888/superblood"
-                        kind: .Program
-                            about: "Pre-alpha coding agent harness in Blood with quota-aware routing, 429 fallback, Telegram control, scope-locked tools and secret redaction."
-                            },
+                    kind: .Program
+                    about: "Pre-alpha coding agent harness in Blood with quota-aware routing, 429 fallback, Telegram control, scope-locked tools and secret redaction."
+                },
                 Project {
                     name: "bctx"
                     url: "https://github.com/saadel/bctx"
