@@ -1131,6 +1131,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
                 },
+                Project {
+                    name: "coag"
+                    url: "https://github.com/elcoosp/coag"
+                    kind: .Package
+                    about: "Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses."
+                },
             ]
         },
         Topic {
