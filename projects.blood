@@ -652,6 +652,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Searches files for a pattern recursively, a small ripgrep clone with SIMD literal search and a regex subset."
                 },
+                Project {
+                    name: "bloodfind"
+                    url: "https://github.com/jezzerstudio/bloodfind"
+                    kind: .Program
+                    about: "Finds files by name recursively, a small fd clone that skips .git and filters by extension and type."
+                },
             ]
         },
         Topic {
