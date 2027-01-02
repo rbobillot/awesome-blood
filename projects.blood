@@ -1209,6 +1209,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files."
                 },
+                Project {
+                    name: "tfscan"
+                    url: "https://github.com/shramanb113/tfscan-blood"
+                    kind: .Program
+                    about: "Scans AWS Terraform with 375 checks ported from checkov, and cannot use the network."
+                },
             ]
         },
         Topic {
