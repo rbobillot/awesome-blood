@@ -628,6 +628,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Jumps to the directories you use most, a port of zoxide that shares its database and understands typos."
                 },
+                Project {
+                    name: "bloodrun"
+                    url: "https://github.com/nashgc/bloodrun"
+                    kind: .Program
+                    about: "Shows every Linux autostart entry in one table, from desktop apps and systemd to cron and Docker."
+                },
             ]
         },
         Topic {
