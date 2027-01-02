@@ -325,6 +325,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Distributed S3-compatible object store built on Raft, with deterministic simulation tests."
                 },
+                Project {
+                    name: "blood-dav"
+                    url: "https://github.com/blood-labs/blood-dav"
+                    kind: .Program
+                    about: "Standalone WebDAV server for testing sync clients with files in memory or on disk."
+                },
             ]
         },
         Topic {
