@@ -1600,6 +1600,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "MCP server that sends agents an event for each new item of an RSS or Atom feed."
                 },
+                Project  {
+                    name: "superblood"                    
+                    url: "https://github.com/yanstd888/superblood"
+                        kind: .Program
+                            about: "Pre-alpha coding agent harness in Blood with quota-aware routing, 429 fallback, Telegram control, scope-locked tools and secret redaction."
+                            },
                 Project {
                     name: "bctx"
                     url: "https://github.com/saadel/bctx"
