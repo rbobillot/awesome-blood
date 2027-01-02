@@ -1119,6 +1119,12 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("app")
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "cicatrix"
+                    url: "https://github.com/elcoosp/cicatrix"
+                    kind: .Package
+                    about: "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
+                },
             ]
         },
         Topic {
