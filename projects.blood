@@ -902,6 +902,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Dux Shell plugin that mounts, unlocks and ejects removable drives, with a daemon written in Blood."
                     skip: .Some("Needs Wayland and UDisks2.")
                 },
+                Project {
+                    name: "bloodshell"
+                    url: "https://github.com/0x7C2f/bloodshell"
+                    kind: .Program
+                    about: "Native terminal emulator for Wayland and Xorg with toggleable wgpu and wl_shm backends."
+                    skip: .Some("Needs Wayland/XCB, xkbcommon, FreeType, Fontconfig, and wgpu-native system libraries.")
+                },
             ]
         },
         Topic {
