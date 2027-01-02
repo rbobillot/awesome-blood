@@ -1149,6 +1149,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses."
                 },
+                Project {
+                    name: "curdle"
+                    url: "https://github.com/RefuseOdd/curdle"
+                    kind: .Program
+                    about: "Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files."
+                },
             ]
         },
         Topic {
