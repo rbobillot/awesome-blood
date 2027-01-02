@@ -1125,6 +1125,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
                 },
+                Project {
+                    name: "thrombin"
+                    url: "https://github.com/elcoosp/thrombin"
+                    kind: .Package
+                    about: "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
+                },
             ]
         },
         Topic {
