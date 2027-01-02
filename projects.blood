@@ -662,6 +662,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "aorte"
                     url: "https://github.com/elcoosp/aorte"
                     kind: .Package
+                    path: .Some("aorte")
                     about: "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
                 },
                 Project {
@@ -753,6 +754,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "clot"
                     url: "https://github.com/elcoosp/clot"
                     kind: .Package
+                    path: .Some("pkg/clot")
                     about: "Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations."
                 },
             ]
@@ -1208,12 +1210,14 @@ pub fn topics() -> Vec<Topic> {
                     name: "cicatrix"
                     url: "https://github.com/elcoosp/cicatrix"
                     kind: .Package
+                    path: .Some("engine")
                     about: "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
                 },
                 Project {
                     name: "thrombin"
                     url: "https://github.com/elcoosp/thrombin"
                     kind: .Package
+                    path: .Some("thrombin")
                     about: "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
                 },
                 Project {
@@ -1548,12 +1552,14 @@ pub fn topics() -> Vec<Topic> {
                     name: "fibrine"
                     url: "https://github.com/elcoosp/fibrine"
                     kind: .Package
+                    path: .Some("fibrine.sync")
                     about: "CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language."
                 },
                 Project {
                     name: "glotte"
                     url: "https://github.com/elcoosp/glotte"
                     kind: .Package
+                    path: .Some("glotte")
                     about: "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
                 },
             ]

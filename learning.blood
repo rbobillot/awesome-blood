@@ -39,9 +39,9 @@ pub fn resources() -> Vec<Resource> {
         },
         Resource {
             title: "Everyday scripts for beginners"
-            url: "https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=rbobillot-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-09"
+            url: "https://github.com/drunk-kraken/everyday-scripts-for-beginners"
             kind: .Tutorial
-            about: "Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28."
+            about: "Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words."
         },
     ]
 }
