@@ -1855,5 +1855,17 @@ pub fn topics() -> Vec<Topic> {
                 },
             ]
         },
+        Topic {
+            title: "User interface"
+            emoji: "🪟"
+            projects: [
+                Project {
+                    name: "serumui"
+                    url: "https://github.com/rishabhx29/serumui"
+                    kind: .Package
+                    about: "Component library for Blood's native UI package, with 151 components, six palettes, shaders, a registry and a browser showcase."
+                },
+            ]
+        },
     ]
 }
