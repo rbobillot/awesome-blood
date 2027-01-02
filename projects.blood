@@ -975,6 +975,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Native terminal emulator for Wayland and Xorg with toggleable wgpu and wl_shm backends."
                     skip: .Some("Needs Wayland/XCB, xkbcommon, FreeType, Fontconfig, and wgpu-native system libraries.")
                 },
+                Project {
+                    name: "blood-menubar"
+                    url: "https://github.com/lucilu1320/blood-menubar"
+                    kind: .Package
+                    about: "Makes menu bar and tray apps for macOS, Windows and Linux, with menus, notifications and windows."
+                },
             ]
         },
         Topic {
