@@ -1765,6 +1765,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and modules from other repositories."
                 },
+                Project {
+                    name: "bloodleaf"
+                    url: "https://github.com/imsus/bloodleaf"
+                    kind: .Program
+                    about: "Static site generator for Markdown and HTML templates that compares the finished site before and after a change."
+                },
             ]
         },
         Topic {
