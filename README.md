@@ -296,6 +296,7 @@ The status shows the latest result:
 | **[bwho](https://github.com/gonzalogjuka/bwho)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a file or folder on Windows, and closes it after asking. | ➖ |
 | **[cadaver](https://github.com/Archee-Studio/cadaver)** | [@Archee-Studio](https://github.com/Archee-Studio) | 💻 Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files. | ✅ |
 | **[ccsync](https://github.com/aoprisan/ccsync)** | [@aoprisan](https://github.com/aoprisan) | 💻 Syncs and backs up Claude Code state across machines, with git sync, profiles, a TUI and archives that use unaudited cryptography. | ✅ |
+| **[coldblood](https://github.com/0motionguy/coldblood)** | [@0motionguy](https://github.com/0motionguy) | 💻 Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly. | ➖ |
 | **[eda](https://github.com/ashaney/eda)** | [@ashaney](https://github.com/ashaney) | 💻 Three-pane file manager with previews and Git support. | ✅ |
 | **[envbro](https://github.com/nicolasLuduena/envbro)** | [@nicolasLuduena](https://github.com/nicolasLuduena) | 💻 Encrypted local vault for development keys that can inject them into commands, with unaudited cryptography. | ✅ |
 | **[FelineStateMachine/bsed](https://github.com/FelineStateMachine/bsed)** | [@FelineStateMachine](https://github.com/FelineStateMachine) | 💻 Streaming sed that follows POSIX, with modes for GNU and macOS scripts. | ✅ |
