@@ -936,6 +936,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "File manager with previews and tags, ported from rustyfiles."
                 },
                 Project {
+                    name: "pake-blood"
+                    url: "https://github.com/AkashPriyadarshii/pake-blood"
+                    kind: .Program
+                    about: "Wraps any URL into a 98.5 KiB Windows 11 desktop app using Blood v0.0.30 and a pure C23 WebView2 host with Zero-RAM tray suspend."
+                    skip: .Some("Needs Windows.")
+                },
+                Project {
                     name: "pdfeditor-macos"
                     url: "https://github.com/danxvv/pdfeditor-macos"
                     kind: .Program
