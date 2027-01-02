@@ -635,6 +635,13 @@ pub fn topics() -> Vec<Topic> {
             emoji: "💾"
             projects: [
                 Project {
+                    name: "blood-mssql"
+                    url: "https://github.com/culpritsql/blood-mssql"
+                    kind: .Package
+                    about: "SQL Server driver with streaming queries and bulk copy over TDS 8.0 using Blood’s unaudited TLS library."
+                    path: .Some("mssql")
+                },
+                Project {
                     name: "linq"
                     url: "https://github.com/dzmitrys-dev/linq-blood-lang"
                     kind: .Package
