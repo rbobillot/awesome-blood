@@ -694,6 +694,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Counts code, comment and blank lines by language, a small tokei clone."
                 },
+                Project {
+                    name: "cadaver"
+                    url: "https://github.com/Archee-Studio/cadaver"
+                    kind: .Program
+                    about: "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."
+                },
             ]
         },
         Topic {
