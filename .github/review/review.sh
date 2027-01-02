@@ -68,7 +68,7 @@ package_name() {
 # that the review is about the package and not about its permissions.
 new_app() {
   [ -f package.blood ] || fail "no package.blood in '${DIR:-/}': set 'path' in projects.blood"
-  local name rev source reply dep grants status=0
+  local name rev source reply git dep grants status=0
   local caps=Clock,Db,Env,Fs,Net,Process,Random,Scheduler,Stdio,Tty
   name=$(package_name .)
   rev=$(git rev-parse HEAD)
@@ -78,7 +78,10 @@ new_app() {
   reply=$(blood pkg add "github:${source%/}@$rev" --name="$name" ${DIR:+--path="$DIR"} --caps="$caps" --allow-ffi --json) || status=$?
   if [ "$status" = 3 ]; then
     # The reply has the lines to add, but not the package itself if only its dependencies need permissions.
-    dep="Dep { name: \"$name\", source: .Git { url: \"${URL%/}\", rev: \"$rev\"${DIR:+, path: \"$DIR\"} }, caps: [.${caps//,/, .}], allow_ffi: true }"
+    # Its address must be the one in the grants of the other packages of the same repository.
+    git="${URL%/}"
+    git="${git%.git}.git"
+    dep="Dep { name: \"$name\", source: .Git { url: \"$git\", rev: \"$rev\"${DIR:+, path: \"$DIR\"} }, caps: [.${caps//,/, .}], allow_ffi: true }"
     dep=$(jq -r --arg dep "$dep" '[.required[] | select(.direct) | .snippet][0] // $dep' <<< "$reply")
     grants=$(jq -r '.required[] | select(.direct | not) | .snippet' <<< "$reply")
     printf 'Package {\n    name: "reviewapp"\n    deps: [%s]\n    grants: [\n%s\n    ]\n}\n' "$dep" "$grants" > package.blood

@@ -37,5 +37,11 @@ pub fn resources() -> Vec<Resource> {
             kind: .Tutorial
             about: "Sixty-nine small broken programs to fix, from the basics to whole projects, modeled on Ziglings and Rustlings."
         },
+        Resource {
+            title: "Everyday scripts for beginners"
+            url: "https://github.com/drunk-kraken/everyday-scripts-for-beginners"
+            kind: .Tutorial
+            about: "Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words."
+        },
     ]
 }
