@@ -1376,6 +1376,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Experimental localized messages that are checked when the program compiles."
                     path: .Some("parla")
                 },
+                Project {
+                    name: "refine"
+                    url: "https://github.com/Dava96/refine"
+                    kind: .Package
+                    about: "Packs struct fields into fewer bits using refinement types, fixed-length text and string patterns."
+                },
             ]
         },
         Topic {
