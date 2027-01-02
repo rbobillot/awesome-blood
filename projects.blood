@@ -676,6 +676,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Shows disk usage by folder with a visual bar, sorted largest first, a small dust clone."
                 },
+                Project {
+                    name: "bloodwc"
+                    url: "https://github.com/jezzerstudio/bloodwc"
+                    kind: .Program
+                    about: "Counts code, comment and blank lines by language, a small tokei clone."
+                },
             ]
         },
         Topic {
