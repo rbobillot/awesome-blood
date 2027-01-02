@@ -1452,6 +1452,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📝"
             projects: [
                 Project {
+                    name: "blood-docx"
+                    url: "https://github.com/aloki-alok/blood-docx"
+                    kind: .Program
+                    about: "Converts Word, Excel and PowerPoint files to Markdown and HTML, from the command line, Python, Node.js or the browser."
+                },
+                Project {
                     name: "blood-lychee"
                     url: "https://github.com/yuseferi/blood-lychee"
                     kind: .Program
