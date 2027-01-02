@@ -1452,6 +1452,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language."
                 },
+                Project {
+                    name: "glotte"
+                    url: "https://github.com/elcoosp/glotte"
+                    kind: .Package
+                    about: "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
+                },
             ]
         },
         Topic {
