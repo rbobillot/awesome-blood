@@ -171,6 +171,7 @@ pub fn statuses() -> Vec<Status> {
         Status { name: "bloodshell", url: "https://github.com/0x7C2f/bloodshell", state: .Passing },
         Status { name: "blood-menubar", url: "https://github.com/lucilu1320/blood-menubar", state: .Passing },
         Status { name: "drip", url: "https://github.com/kriai/drip", state: .Passing },
+        Status { name: "Mochi", url: "https://github.com/hatif03/mochi", state: .Passing },
         Status { name: "bloodywasm-optimizer", url: "https://github.com/ilyasakin/bloodywasm-optimizer", state: .Passing },
         Status { name: "bloodywasm", url: "https://github.com/ilyasakin/bloodywasm", state: .Passing },
         Status { name: "Bloath", url: "https://github.com/komplexkonjugat/bloath", state: .Passing },
