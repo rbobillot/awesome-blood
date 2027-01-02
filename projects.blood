@@ -646,6 +646,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Package
                     about: "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
                 },
+                Project {
+                    name: "bloodgrep"
+                    url: "https://github.com/jezzerstudio/bloodgrep"
+                    kind: .Program
+                    about: "Searches files for a pattern recursively, a small ripgrep clone with SIMD literal search and a regex subset."
+                },
             ]
         },
         Topic {
