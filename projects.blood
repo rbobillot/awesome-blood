@@ -670,6 +670,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Queries and pretty-prints JSON from the terminal, a small jq clone."
                 },
+                Project {
+                    name: "blooddu"
+                    url: "https://github.com/jezzerstudio/blooddu"
+                    kind: .Program
+                    about: "Shows disk usage by folder with a visual bar, sorted largest first, a small dust clone."
+                },
             ]
         },
         Topic {
