@@ -411,6 +411,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Records games or the desktop on Windows 11, and saves the last minutes with a hotkey."
                 },
+                Project {
+                    name: "blood-orng"
+                    url: "https://github.com/JalopyMusic/blood-orng"
+                    kind: .Program
+                    about: "Builds VST3 effects and instruments for music programs, and checks that their knobs come back after reopening."
+                },
             ]
         },
         Topic {
