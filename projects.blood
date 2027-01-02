@@ -1793,7 +1793,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "rubro"
                     url: "https://github.com/caionunespn/rubro"
                     kind: .Package
-                    about: "UI components for Blood Native that a command copies into your app, so you can edit them."
+                    about: "UI components for Blood Native and blood-web that a command copies into your app, so you can edit them."
                     skip: .Some("Needs Blood Native, which comes from npm.")
                 },
             ]
