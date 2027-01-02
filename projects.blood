@@ -1232,6 +1232,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Indexes every public package manifest on GitHub, and serves a site with capability badges and generated API docs."
                     path: .Some("crawler")
                 },
+                Project {
+                    name: "cicatrix"
+                    url: "https://github.com/elcoosp/cicatrix"
+                    kind: .Package
+                    path: .Some("engine")
+                    about: "Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff."
+                },
             ]
         },
         Topic {

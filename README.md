@@ -392,6 +392,7 @@ The status shows the latest result:
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
 | **[BReview](https://github.com/raheelriax/breview)** | [@raheelriax](https://github.com/raheelriax) | 💻 Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff. | ➖ |
 | **[buildpack-blood](https://github.com/jamesward/buildpack-blood)** | [@jamesward](https://github.com/jamesward) | 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. | ➖ |
+| **[cicatrix](https://github.com/elcoosp/cicatrix)** | [@elcoosp](https://github.com/elcoosp) | 📦 Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff. | ➖ |
 | **[coag](https://github.com/elcoosp/coag)** | [@elcoosp](https://github.com/elcoosp) | 📦 Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses. | ➖ |
 | **[curdle](https://github.com/RefuseOdd/curdle)** | [@RefuseOdd](https://github.com/RefuseOdd) | 💻 Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. | ➖ |
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
