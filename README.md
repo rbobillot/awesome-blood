@@ -213,6 +213,7 @@ The status shows the latest result:
 | **[bloody-tokens](https://github.com/mixlayer/bloody-tokens)** | [@mixlayer](https://github.com/mixlayer) | 💻 Terminal chat and API server that runs Qwen models on NVIDIA GPUs or the CPU. | ➖ |
 | **[bpe](https://github.com/superintelligenceco/bpe)** | [@superintelligenceco](https://github.com/superintelligenceco) | 📦 Pure-Blood tiktoken-compatible BPE tokenizer supporting cl100k_base, o200k_base, and r50k_base. | ✅ |
 | **[hnsw](https://github.com/superintelligenceco/hnsw)** | [@superintelligenceco](https://github.com/superintelligenceco) | 📦 Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index with SQ8 quantization. | ✅ |
+| **[trabecule](https://github.com/elcoosp/trabecule)** | [@elcoosp](https://github.com/elcoosp) | 📦 Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants. | ➖ |
 
 ### 🌐 APIs and networking
 
