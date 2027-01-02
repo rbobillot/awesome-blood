@@ -954,10 +954,10 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs macOS.")
                 },
                 Project {
-                    name: "Traylit"
-                    url: "https://github.com/PranshuBasak/Traylit"
+                    name: "BloodTray"
+                    url: "https://github.com/PranshuBasak/BloodTray"
                     kind: .Program
-                    about: "Sixty small image, video, audio, text and file tools behind one icon in the Windows tray, rewritten from QUANT."
+                    about: "103 small tools for images, video, audio, text, the screen and the phone behind one icon in the Windows tray, rewritten from QUANT."
                     skip: .Some("Needs Windows.")
                 },
                 Project {
