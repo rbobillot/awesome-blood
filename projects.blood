@@ -437,6 +437,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages."
                 },
                 Project {
+                    name: "coldblood"
+                    url: "https://github.com/0motionguy/coldblood"
+                    kind: .Program
+                    about: "Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly."
+                },
+                Project {
                     name: "pdfblood"
                     url: "https://github.com/ohernandezdev/pdfblood"
                     kind: .Program
