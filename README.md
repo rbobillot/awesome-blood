@@ -376,6 +376,7 @@ The status shows the latest result:
 | **[drip](https://github.com/kriai/drip)** | [@kriai](https://github.com/kriai) | 💻 Push-to-talk dictation for macOS that types what you say at the cursor. | ➖ |
 | **[duxkie](https://tangled.org/gvolpe.com/duxkie)** | [Gabriel Volpe](https://gvolpe.com) | 💻 Dux Shell plugin that mounts, unlocks and ejects removable drives, with a daemon written in Blood. | ➖ |
 | **[Glimpse](https://github.com/ExtraBinoss/Glimpse)** | [@ExtraBinoss](https://github.com/ExtraBinoss) | 💻 File previewer for GNOME Files, for documents, videos and 3D models. | ➖ |
+| **[Mochi](https://github.com/hatif03/mochi)** | [@hatif03](https://github.com/hatif03) | 💻 Free, offline push-to-talk dictation app for Windows, macOS and Linux, written in Blood on Telegram's TinyASR speech models. | ➖ |
 | **[napkin](https://github.com/inxilpro/napkin)** | [@inxilpro](https://github.com/inxilpro) | 💻 Notepad calculator for macOS that answers math typed in plain words. | ✅ |
 | **[omashop](https://github.com/ferdousbhai/omashop)** | [@ferdousbhai](https://github.com/ferdousbhai) | 💻 Native shopping app and CLI for Linux (Vulkan) and macOS (Metal) with curated animal-free picks, clipboard visual search across Shopify Global Catalog, and local price-drop alerts. | ➖ |
 | **[opah](https://github.com/regueiroangel/opah)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 File manager with previews and tags, ported from rustyfiles. | ✅ |
