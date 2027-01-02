@@ -226,6 +226,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("discord")
                 },
                 Project {
+                    name: "Plasmaflow"
+                    url: "https://github.com/ctrlaltship/plasmaflow"
+                    kind: .Package
+                    about: "Durable workflow SDK that replays completed steps and waits for timers, signals or approvals."
+                    path: .Some("packages/sdk")
+                },
+                Project {
                     name: "postshiba-blood"
                     url: "https://github.com/postshiba/postshiba-blood"
                     kind: .Package
