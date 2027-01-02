@@ -441,6 +441,7 @@ The status shows the latest result:
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[birds-rally](https://github.com/TimothyMeadows/birds-rally)** | [@TimothyMeadows](https://github.com/TimothyMeadows) | 💻 Top-down combat racing game for one to six players, for Windows and Linux. | ➖ |
+| **[bitey](https://github.com/tinrab/bitey)** | [@tinrab](https://github.com/tinrab) | 📦 Data-driven game engine made for you and AI, inspired by Bevy. | ➖ |
 | **[blood-of-duty](https://github.com/nearbycoder/blood-of-duty)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Five-a-side first-person shooter for the browser, drawn with WebGPU. | ✅ |
 | **[blood-patch-six](https://github.com/zhabinskiy/blood-patch-six)** | [@zhabinskiy](https://github.com/zhabinskiy) | 💻 Small 3D browser game where you plug cables to build up music. | ✅ |
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |

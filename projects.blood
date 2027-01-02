@@ -1539,6 +1539,13 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in."
                 },
+                Project {
+                    name: "bitey"
+                    url: "https://github.com/tinrab/bitey"
+                    kind: .Package
+                    about: "Data-driven game engine made for you and AI, inspired by Bevy."
+                    path: .Some("pkg/bitey")
+                },
             ]
         },
         Topic {
